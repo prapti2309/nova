@@ -1,0 +1,18 @@
+{
+  "dataset_id": "nova-exp02-original-cc0",
+  "version": "1.0.0",
+  "licence": "CC0-1.0 (original authored technical prose)",
+  "source": "authored locally for Phase 10.1 controlled CPU experiment",
+  "contains_user_data": false,
+  "created_at": "2026-12-22T10:52:15.555230+00:00",
+  "train": {
+    "lines": 160,
+    "bytes": 13312,
+    "sha256": "cc3450e099eb71289db663cfda0290322ff1f0763952bfed6ad58c5c11922137"
+  },
+  "eval": {
+    "lines": 32,
+    "bytes": 2780,
+    "sha256": "76be17a06c2c16efa5ca54a58f67d0d8959eb49721dea0bc6a192e71113aabdf"
+  }
+}

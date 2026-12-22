@@ -1,0 +1,2 @@
+The architecture uses RMSNorm, RoPE, causal self-attention, and SwiGLU layers.
+Reproducible experiments fix the random seed and record dataset metadata.

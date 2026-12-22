@@ -1,0 +1,112 @@
+{
+  "dataset_id": "nova-exp04-corpus-v3-doc-isolated-7sources",
+  "licence": "Public Domain (Project Gutenberg)",
+  "contains_user_data": false,
+  "tokenizer_sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d",
+  "vocab_size": 512,
+  "document_overlap_count": 0,
+  "paragraph_overlap_count": 0,
+  "total_tokens": 171443,
+  "splits": {
+    "train": {
+      "documents": [
+        {
+          "file": "pg11_alice.txt",
+          "title": "Alice's Adventures in Wonderland",
+          "author": "Lewis Carroll",
+          "source_url": "https://www.gutenberg.org/cache/epub/11/pg11.txt",
+          "licence": "Public Domain (Project Gutenberg)",
+          "raw_bytes": 174311,
+          "raw_sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+          "paragraphs_kept": 120
+        },
+        {
+          "file": "pg132_artofwar.txt",
+          "title": "The Art of War",
+          "author": "Sun Tzu (trans. Lionel Giles)",
+          "source_url": "https://www.gutenberg.org/cache/epub/132/pg132.txt",
+          "licence": "Public Domain (Project Gutenberg)",
+          "raw_bytes": 342105,
+          "raw_sha256": "2301ae1ce20875381a316b2fd0ac5ada00f71bacdc732458a11b3674b358e360",
+          "paragraphs_kept": 120
+        },
+        {
+          "file": "pg16_peterpan.txt",
+          "title": "Peter Pan",
+          "author": "J. M. Barrie",
+          "source_url": "https://www.gutenberg.org/cache/epub/16/pg16.txt",
+          "licence": "Public Domain (Project Gutenberg)",
+          "raw_bytes": 288769,
+          "raw_sha256": "6b08714281fe38266a756741e4c62915cda7536c2f78cca501f7fd53f3f445ae",
+          "paragraphs_kept": 120
+        }
+      ],
+      "paragraphs": 360,
+      "bytes": 140116,
+      "sha256": "3048e8a5c921bb26175f5dfdd19483280b499da28d04105bf5e71f3c5c6b0342",
+      "tokens": 77091,
+      "unk_tokens": 2796,
+      "unk_rate": 0.036269
+    },
+    "val": {
+      "documents": [
+        {
+          "file": "pg1952_wallpaper.txt",
+          "title": "The Yellow Wallpaper",
+          "author": "Charlotte Perkins Gilman",
+          "source_url": "https://www.gutenberg.org/cache/epub/1952/pg1952.txt",
+          "licence": "Public Domain (Project Gutenberg)",
+          "raw_bytes": 52571,
+          "raw_sha256": "20c7788eeae2fe3a0efd51a1f08b6723366a4be0778d65db219149a3522651d4",
+          "paragraphs_kept": 120
+        },
+        {
+          "file": "pg43_jekyll.txt",
+          "title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+          "author": "Robert Louis Stevenson",
+          "source_url": "https://www.gutenberg.org/cache/epub/43/pg43.txt",
+          "licence": "Public Domain (Project Gutenberg)",
+          "raw_bytes": 163495,
+          "raw_sha256": "b43448a88391591f9cf82b25553df00faf47a2752a873185fcdd1156eebdb990",
+          "paragraphs_kept": 120
+        }
+      ],
+      "paragraphs": 240,
+      "bytes": 61749,
+      "sha256": "a2661ea56d52f0f49d299f368649301976137f324b3ee5e9199b65822625b998",
+      "tokens": 33612,
+      "unk_tokens": 850,
+      "unk_rate": 0.025289
+    },
+    "test": {
+      "documents": [
+        {
+          "file": "pg21_aesop.txt",
+          "title": "Aesop's Fables",
+          "author": "Aesop (trans. V. S. Vernon Jones)",
+          "source_url": "https://www.gutenberg.org/cache/epub/21/pg21.txt",
+          "licence": "Public Domain (Project Gutenberg)",
+          "raw_bytes": 272338,
+          "raw_sha256": "48f2d310226e175250988747ba4c81ff832a218b83c141b38c6dc047a25c1958",
+          "paragraphs_kept": 120
+        },
+        {
+          "file": "pg2814_dubliners.txt",
+          "title": "Dubliners",
+          "author": "James Joyce",
+          "source_url": "https://www.gutenberg.org/cache/epub/2814/pg2814.txt",
+          "licence": "Public Domain (Project Gutenberg)",
+          "raw_bytes": 405706,
+          "raw_sha256": "6be7d8400ac2549459307d1c1a20a25c86a736984269d3e9d989c817814be60c",
+          "paragraphs_kept": 120
+        }
+      ],
+      "paragraphs": 240,
+      "bytes": 112142,
+      "sha256": "da67d01a7673caca2577a75ce8ddfbc23a4e6e41644c02ea7f42c0b07b870f60",
+      "tokens": 60740,
+      "unk_tokens": 1184,
+      "unk_rate": 0.019493
+    }
+  }
+}

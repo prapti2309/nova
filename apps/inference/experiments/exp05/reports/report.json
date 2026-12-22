@@ -1,0 +1,13 @@
+{
+  "final_step": 800,
+  "train_loss": 5.010576,
+  "val_loss": 5.619617,
+  "perplexity": 275.7839,
+  "best_val_loss": 5.619617,
+  "tokens_processed": 22568,
+  "elapsed_seconds": 55.969,
+  "device": "cpu",
+  "checkpoint_dir": "C:\\Users\\PRAPS\\Desktop\\gpt\\apps\\inference\\experiments\\exp05\\checkpoints",
+  "cancelled": false,
+  "rng_restored": true
+}

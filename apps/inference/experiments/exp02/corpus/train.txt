@@ -1,0 +1,160 @@
+Language models predict the next token given a sequence of previous tokens.
+Causal self-attention ensures that each token only attends to earlier positions.
+Rotary positional embeddings encode relative token positions inside attention.
+RMSNorm normalizes hidden states using the root mean square without subtracting the mean.
+SwiGLU combines a linear projection with a SiLU gate inside the feed-forward block.
+SentencePiece builds a subword vocabulary directly from raw text using BPE merges.
+Checkpoints store model weights, optimizer state, global step, and random number state.
+Atomic file writes prevent corrupted checkpoints if a training process crashes.
+Evaluation datasets must be kept separate from training data to avoid leakage.
+Perplexity is the exponential of cross-entropy loss on a valid token sequence.
+Validation loss helps detect overfitting when training continues for many steps.
+Reproducible experiments record dataset checksums, tokenizer checksums, and random seeds.
+FastAPI handles authenticated HTTP requests and enforces role-based access control.
+Cross-site request forgery protection checks a constant-time session token header.
+SQLite stores local development records while PostgreSQL supports multi-user scale.
+Retrieval-augmented generation grounds answers in relevant document chunks.
+Dense vector embeddings map semantically similar sentences close together in space.
+Cosine similarity measures the angle between normalized embedding vectors.
+Document ingestion validates file type, byte size, and page count before extraction.
+Hardware telemetry tracks available memory, disk space, and compute device status.
+Language models predict the next token given a sequence of previous tokens.
+Causal self-attention ensures that each token only attends to earlier positions.
+Rotary positional embeddings encode relative token positions inside attention.
+RMSNorm normalizes hidden states using the root mean square without subtracting the mean.
+SwiGLU combines a linear projection with a SiLU gate inside the feed-forward block.
+SentencePiece builds a subword vocabulary directly from raw text using BPE merges.
+Checkpoints store model weights, optimizer state, global step, and random number state.
+Atomic file writes prevent corrupted checkpoints if a training process crashes.
+Evaluation datasets must be kept separate from training data to avoid leakage.
+Perplexity is the exponential of cross-entropy loss on a valid token sequence.
+Validation loss helps detect overfitting when training continues for many steps.
+Reproducible experiments record dataset checksums, tokenizer checksums, and random seeds.
+FastAPI handles authenticated HTTP requests and enforces role-based access control.
+Cross-site request forgery protection checks a constant-time session token header.
+SQLite stores local development records while PostgreSQL supports multi-user scale.
+Retrieval-augmented generation grounds answers in relevant document chunks.
+Dense vector embeddings map semantically similar sentences close together in space.
+Cosine similarity measures the angle between normalized embedding vectors.
+Document ingestion validates file type, byte size, and page count before extraction.
+Hardware telemetry tracks available memory, disk space, and compute device status.
+Language models predict the next token given a sequence of previous tokens.
+Causal self-attention ensures that each token only attends to earlier positions.
+Rotary positional embeddings encode relative token positions inside attention.
+RMSNorm normalizes hidden states using the root mean square without subtracting the mean.
+SwiGLU combines a linear projection with a SiLU gate inside the feed-forward block.
+SentencePiece builds a subword vocabulary directly from raw text using BPE merges.
+Checkpoints store model weights, optimizer state, global step, and random number state.
+Atomic file writes prevent corrupted checkpoints if a training process crashes.
+Evaluation datasets must be kept separate from training data to avoid leakage.
+Perplexity is the exponential of cross-entropy loss on a valid token sequence.
+Validation loss helps detect overfitting when training continues for many steps.
+Reproducible experiments record dataset checksums, tokenizer checksums, and random seeds.
+FastAPI handles authenticated HTTP requests and enforces role-based access control.
+Cross-site request forgery protection checks a constant-time session token header.
+SQLite stores local development records while PostgreSQL supports multi-user scale.
+Retrieval-augmented generation grounds answers in relevant document chunks.
+Dense vector embeddings map semantically similar sentences close together in space.
+Cosine similarity measures the angle between normalized embedding vectors.
+Document ingestion validates file type, byte size, and page count before extraction.
+Hardware telemetry tracks available memory, disk space, and compute device status.
+Language models predict the next token given a sequence of previous tokens.
+Causal self-attention ensures that each token only attends to earlier positions.
+Rotary positional embeddings encode relative token positions inside attention.
+RMSNorm normalizes hidden states using the root mean square without subtracting the mean.
+SwiGLU combines a linear projection with a SiLU gate inside the feed-forward block.
+SentencePiece builds a subword vocabulary directly from raw text using BPE merges.
+Checkpoints store model weights, optimizer state, global step, and random number state.
+Atomic file writes prevent corrupted checkpoints if a training process crashes.
+Evaluation datasets must be kept separate from training data to avoid leakage.
+Perplexity is the exponential of cross-entropy loss on a valid token sequence.
+Validation loss helps detect overfitting when training continues for many steps.
+Reproducible experiments record dataset checksums, tokenizer checksums, and random seeds.
+FastAPI handles authenticated HTTP requests and enforces role-based access control.
+Cross-site request forgery protection checks a constant-time session token header.
+SQLite stores local development records while PostgreSQL supports multi-user scale.
+Retrieval-augmented generation grounds answers in relevant document chunks.
+Dense vector embeddings map semantically similar sentences close together in space.
+Cosine similarity measures the angle between normalized embedding vectors.
+Document ingestion validates file type, byte size, and page count before extraction.
+Hardware telemetry tracks available memory, disk space, and compute device status.
+Language models predict the next token given a sequence of previous tokens.
+Causal self-attention ensures that each token only attends to earlier positions.
+Rotary positional embeddings encode relative token positions inside attention.
+RMSNorm normalizes hidden states using the root mean square without subtracting the mean.
+SwiGLU combines a linear projection with a SiLU gate inside the feed-forward block.
+SentencePiece builds a subword vocabulary directly from raw text using BPE merges.
+Checkpoints store model weights, optimizer state, global step, and random number state.
+Atomic file writes prevent corrupted checkpoints if a training process crashes.
+Evaluation datasets must be kept separate from training data to avoid leakage.
+Perplexity is the exponential of cross-entropy loss on a valid token sequence.
+Validation loss helps detect overfitting when training continues for many steps.
+Reproducible experiments record dataset checksums, tokenizer checksums, and random seeds.
+FastAPI handles authenticated HTTP requests and enforces role-based access control.
+Cross-site request forgery protection checks a constant-time session token header.
+SQLite stores local development records while PostgreSQL supports multi-user scale.
+Retrieval-augmented generation grounds answers in relevant document chunks.
+Dense vector embeddings map semantically similar sentences close together in space.
+Cosine similarity measures the angle between normalized embedding vectors.
+Document ingestion validates file type, byte size, and page count before extraction.
+Hardware telemetry tracks available memory, disk space, and compute device status.
+Language models predict the next token given a sequence of previous tokens.
+Causal self-attention ensures that each token only attends to earlier positions.
+Rotary positional embeddings encode relative token positions inside attention.
+RMSNorm normalizes hidden states using the root mean square without subtracting the mean.
+SwiGLU combines a linear projection with a SiLU gate inside the feed-forward block.
+SentencePiece builds a subword vocabulary directly from raw text using BPE merges.
+Checkpoints store model weights, optimizer state, global step, and random number state.
+Atomic file writes prevent corrupted checkpoints if a training process crashes.
+Evaluation datasets must be kept separate from training data to avoid leakage.
+Perplexity is the exponential of cross-entropy loss on a valid token sequence.
+Validation loss helps detect overfitting when training continues for many steps.
+Reproducible experiments record dataset checksums, tokenizer checksums, and random seeds.
+FastAPI handles authenticated HTTP requests and enforces role-based access control.
+Cross-site request forgery protection checks a constant-time session token header.
+SQLite stores local development records while PostgreSQL supports multi-user scale.
+Retrieval-augmented generation grounds answers in relevant document chunks.
+Dense vector embeddings map semantically similar sentences close together in space.
+Cosine similarity measures the angle between normalized embedding vectors.
+Document ingestion validates file type, byte size, and page count before extraction.
+Hardware telemetry tracks available memory, disk space, and compute device status.
+Language models predict the next token given a sequence of previous tokens.
+Causal self-attention ensures that each token only attends to earlier positions.
+Rotary positional embeddings encode relative token positions inside attention.
+RMSNorm normalizes hidden states using the root mean square without subtracting the mean.
+SwiGLU combines a linear projection with a SiLU gate inside the feed-forward block.
+SentencePiece builds a subword vocabulary directly from raw text using BPE merges.
+Checkpoints store model weights, optimizer state, global step, and random number state.
+Atomic file writes prevent corrupted checkpoints if a training process crashes.
+Evaluation datasets must be kept separate from training data to avoid leakage.
+Perplexity is the exponential of cross-entropy loss on a valid token sequence.
+Validation loss helps detect overfitting when training continues for many steps.
+Reproducible experiments record dataset checksums, tokenizer checksums, and random seeds.
+FastAPI handles authenticated HTTP requests and enforces role-based access control.
+Cross-site request forgery protection checks a constant-time session token header.
+SQLite stores local development records while PostgreSQL supports multi-user scale.
+Retrieval-augmented generation grounds answers in relevant document chunks.
+Dense vector embeddings map semantically similar sentences close together in space.
+Cosine similarity measures the angle between normalized embedding vectors.
+Document ingestion validates file type, byte size, and page count before extraction.
+Hardware telemetry tracks available memory, disk space, and compute device status.
+Language models predict the next token given a sequence of previous tokens.
+Causal self-attention ensures that each token only attends to earlier positions.
+Rotary positional embeddings encode relative token positions inside attention.
+RMSNorm normalizes hidden states using the root mean square without subtracting the mean.
+SwiGLU combines a linear projection with a SiLU gate inside the feed-forward block.
+SentencePiece builds a subword vocabulary directly from raw text using BPE merges.
+Checkpoints store model weights, optimizer state, global step, and random number state.
+Atomic file writes prevent corrupted checkpoints if a training process crashes.
+Evaluation datasets must be kept separate from training data to avoid leakage.
+Perplexity is the exponential of cross-entropy loss on a valid token sequence.
+Validation loss helps detect overfitting when training continues for many steps.
+Reproducible experiments record dataset checksums, tokenizer checksums, and random seeds.
+FastAPI handles authenticated HTTP requests and enforces role-based access control.
+Cross-site request forgery protection checks a constant-time session token header.
+SQLite stores local development records while PostgreSQL supports multi-user scale.
+Retrieval-augmented generation grounds answers in relevant document chunks.
+Dense vector embeddings map semantically similar sentences close together in space.
+Cosine similarity measures the angle between normalized embedding vectors.
+Document ingestion validates file type, byte size, and page count before extraction.
+Hardware telemetry tracks available memory, disk space, and compute device status.

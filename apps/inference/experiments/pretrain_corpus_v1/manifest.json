@@ -1,0 +1,50 @@
+{
+  "corpus_id": "NOVA_PRETRAIN_CORPUS_V1",
+  "sources": {
+    "gutenberg_pd": {
+      "train": [
+        "pg11_alice.txt",
+        "pg132_artofwar.txt",
+        "pg16_peterpan.txt",
+        "pg21_aesop.txt",
+        "pg2814_dubliners.txt"
+      ],
+      "val": [
+        "pg1952_wallpaper.txt"
+      ],
+      "test": [
+        "pg43_jekyll.txt"
+      ],
+      "licence": "Public Domain"
+    },
+    "dolly_15k": {
+      "records": 15011,
+      "licence": "CC BY-SA 3.0",
+      "raw_sha256": "2df9083338b4abd6bceb5635764dab5d833b393b55759dffb0959b6fcbf794ec"
+    }
+  },
+  "tokenizer_v3_sha256": "77142467a0d63ff95e572755739ef8e3a9b2ef097c5e7c7109f2597c4d971a3a",
+  "vocab_size": 2048,
+  "total_tokens": 3160310,
+  "elapsed_seconds": 9.34,
+  "splits": {
+    "train": {
+      "bytes": 7549998,
+      "tokens": 2838943,
+      "unk_tokens": 0,
+      "sha256": "3712ce0fe1b6b302bf1041c8589c0fd492b787779a24040f89c30ca4c57ac231"
+    },
+    "val": {
+      "bytes": 397157,
+      "tokens": 151913,
+      "unk_tokens": 0,
+      "sha256": "7ac479aafbd73182fec14d24071501ca587b6e6802004036ea739217f6e12ea6"
+    },
+    "test": {
+      "bytes": 457968,
+      "tokens": 169454,
+      "unk_tokens": 0,
+      "sha256": "9c4aa2a87e48a618b9f5c4e71aa6e1ee4f7864932b048f54069ee3b5ebc10202"
+    }
+  }
+}

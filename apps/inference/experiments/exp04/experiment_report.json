@@ -1,0 +1,113 @@
+{
+  "experiment_id": "exp04",
+  "created_at": "2026-12-22T13:12:27.655939+00:00",
+  "total_params": 430752,
+  "tokenizer_sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d",
+  "best_checkpoint_sha256": "d157ad01456f96905adef148081526619b68983799da9c46dad44741dd742f1d",
+  "latest_checkpoint_sha256": "f827764ddc6224102111ef95aad66ab4ff9468a6c88ecfed82ed7657d6f3e74a",
+  "ram_before_mb": 697.5,
+  "ram_after_train_mb": 618.4,
+  "training_summary": {
+    "final_step": 49,
+    "train_loss": 4.553027,
+    "val_loss": 4.835222,
+    "perplexity": 125.8665,
+    "best_val_loss": 4.835222,
+    "tokens_processed": 6076,
+    "elapsed_seconds": 11.969,
+    "device": "cpu",
+    "checkpoint_dir": "C:\\Users\\PRAPS\\Desktop\\gpt\\apps\\inference\\experiments\\exp04\\checkpoints",
+    "cancelled": true,
+    "rng_restored": false
+  },
+  "eval_best_full_val": {
+    "timestamp": "2026-12-22T13:11:46.317063+00:00",
+    "evaluation_type": "full_val_split",
+    "checkpoint_sha256": "d157ad01456f96905adef148081526619b68983799da9c46dad44741dd742f1d",
+    "tokenizer_sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d",
+    "global_step": 49,
+    "device": "cpu",
+    "seed": 42,
+    "token_count": 32550,
+    "eval_loss": 4.755573,
+    "perplexity": 116.2302,
+    "top1_accuracy": 0.105653,
+    "top5_accuracy": 0.25874,
+    "elapsed_seconds": 21.719,
+    "tokens_per_second": 1498.69,
+    "disclaimer": "Automatic language-model metrics do not prove semantic understanding."
+  },
+  "eval_best_full_test": {
+    "timestamp": "2026-12-22T13:12:08.437195+00:00",
+    "evaluation_type": "held_out_test_split",
+    "checkpoint_sha256": "d157ad01456f96905adef148081526619b68983799da9c46dad44741dd742f1d",
+    "tokenizer_sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d",
+    "global_step": 49,
+    "device": "cpu",
+    "seed": 42,
+    "token_count": 58838,
+    "eval_loss": 4.897839,
+    "perplexity": 133.9999,
+    "top1_accuracy": 0.089007,
+    "top5_accuracy": 0.232214,
+    "elapsed_seconds": 22.047,
+    "tokens_per_second": 2668.75,
+    "disclaimer": "Automatic language-model metrics do not prove semantic understanding."
+  },
+  "eval_latest_full_test": {
+    "timestamp": "2026-12-22T13:12:26.025214+00:00",
+    "evaluation_type": "held_out_test_split",
+    "checkpoint_sha256": "f827764ddc6224102111ef95aad66ab4ff9468a6c88ecfed82ed7657d6f3e74a",
+    "tokenizer_sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d",
+    "global_step": 49,
+    "device": "cpu",
+    "seed": 42,
+    "token_count": 58838,
+    "eval_loss": 4.897839,
+    "perplexity": 133.9999,
+    "top1_accuracy": 0.089007,
+    "top5_accuracy": 0.232214,
+    "elapsed_seconds": 17.516,
+    "tokens_per_second": 3359.1,
+    "disclaimer": "Automatic language-model metrics do not prove semantic understanding."
+  },
+  "eval_on_shared_exp03_set": {
+    "timestamp": "2026-12-22T13:12:26.283135+00:00",
+    "evaluation_type": "controlled_exp03_eval_set",
+    "checkpoint_sha256": "d157ad01456f96905adef148081526619b68983799da9c46dad44741dd742f1d",
+    "tokenizer_sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d",
+    "global_step": 49,
+    "device": "cpu",
+    "seed": 42,
+    "token_count": 1116,
+    "eval_loss": 5.717509,
+    "perplexity": 304.1462,
+    "top1_accuracy": 0.037634,
+    "top5_accuracy": 0.098566,
+    "elapsed_seconds": 0.188,
+    "tokens_per_second": 5936.17,
+    "disclaimer": "Automatic language-model metrics do not prove semantic understanding."
+  },
+  "samples": [
+    {
+      "prompt": "Alice was beginning to get",
+      "default_output": "her \u2047 ,  \u2047  I \u2047  a sheer was she,e wou she n",
+      "rep_penalty_1_2_output": "h she,  \u2047 eow a sheer was she,e wou she n"
+    },
+    {
+      "prompt": "The art of war is",
+      "default_output": "ing she,  \u2047  I \u2047  a sheer was she,e wou she n",
+      "rep_penalty_1_2_output": "ing she,  \u2047  theow a sheere g she,e wou she n"
+    },
+    {
+      "prompt": "Hello, how are you?",
+      "default_output": " \u2047  she,  \u2047  I \u2047  a sheer was she,e wou she n",
+      "rep_penalty_1_2_output": "ing she,  \u2047  the g h a sheer wass the,e wou she n"
+    },
+    {
+      "prompt": "Language models predict",
+      "default_output": "se she fell fhe a sheer was she,e wou she n",
+      "rep_penalty_1_2_output": "se she fel to g h a sheer was she,e wou she n"
+    }
+  ]
+}

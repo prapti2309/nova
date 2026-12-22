@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --nova-bg: #F6F6F3;
+  --nova-surface: #FFFFFF;
+  --nova-subtle: #EDEEEA;
+  --nova-ink: #17191D;
+  --nova-muted: #69717B;
+  --nova-border: #E3E5E0;
+  --nova-accent: #5B63DC;
+}
+
+.dark {
+  --nova-bg: #101216;
+  --nova-surface: #191C22;
+  --nova-subtle: #242832;
+  --nova-ink: #F5F5F3;
+  --nova-muted: #A2A8B3;
+  --nova-border: #30343D;
+  --nova-accent: #929AFF;
+}
+
+@layer base {
+  body {
+    font-family: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--nova-bg);
+    color: var(--nova-ink);
+  }
+
+  code, pre, kbd {
+    font-family: "JetBrains Mono", "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--nova-accent);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

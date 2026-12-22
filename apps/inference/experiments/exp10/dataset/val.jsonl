@@ -1,0 +1,176 @@
+{"user": "What is the capital of Alabama?", "assistant": "Montgomery is the capital", "category": "open_qa", "tokens": 29}
+{"user": "Where is Venezuela?", "assistant": "Venezuela is located in South America, next to Colombia, Brazil and Guyana.", "category": "open_qa", "tokens": 59}
+{"user": "Which characters belong to DC or Marvel Universe? Black Widow, Black Canary", "assistant": "Black Widow is Marvel, Black Canary is DC", "category": "classification", "tokens": 64}
+{"user": "What is a Tide?", "assistant": "Tides are the rise and fall of sea levels caused by the combined effects of the gravitational forces exerted by the Moon.", "category": "open_qa", "tokens": 61}
+{"user": "How many cats did Freddie Mercury have?", "assistant": "Freddie Mercury had ten cats.", "category": "open_qa", "tokens": 36}
+{"user": "Who are some famous classical composers?", "assistant": "Some well known classical composers are Mozart, Bach and Beethoven", "category": "open_qa", "tokens": 46}
+{"user": "Which state's capital is inaccessible by road?", "assistant": "Juneau, Alaska is inaccessible by road, but cars can get to the city via ferry.", "category": "open_qa", "tokens": 61}
+{"user": "Why was revenge of the jedi renamed to return of the jedi?", "assistant": "George Lucas changed the title as he realized that true Jedi wouldn't seek revenge.", "category": "open_qa", "tokens": 61}
+{"user": "Identify which instrument is string or percussion: Tamborim, Veena", "assistant": "Veena is string, Tamborim is percussion.", "category": "classification", "tokens": 52}
+{"user": "Let's make a targeted list of banks located in New York City", "assistant": "- Chase\n- Citi \n- BNY Mellon\n- Goldman Sachs", "category": "brainstorming", "tokens": 64}
+{"user": "How many feet are in 1 mile?", "assistant": "5,280 feet", "category": "open_qa", "tokens": 24}
+{"user": "Name some Ivy League schools", "assistant": "Some Ivy League schools are Cornell, Harvard, Yale, Dartmouth and Columbia", "category": "brainstorming", "tokens": 57}
+{"user": "What dog breed is a mix between a Cocker Spaniel and a Poodle?", "assistant": "Cockapoo", "category": "open_qa", "tokens": 38}
+{"user": "Suggest some sports I can do solo?", "assistant": "You can run, swim, cycle, dance - all by yourself.", "category": "brainstorming", "tokens": 45}
+{"user": "What is a good dad joke?", "assistant": "What do you call an okay factory?  A satisfactory.", "category": "open_qa", "tokens": 38}
+{"user": "Identify the bird from the list: Racoon, Golden eagle, Anteater", "assistant": "Golden eagle", "category": "classification", "tokens": 41}
+{"user": "Give me a title of one of the \"Harry Potter\" novels.", "assistant": "Harry Potter and the Deathly Hallows", "category": "open_qa", "tokens": 48}
+{"user": "how many limbs are in yoga", "assistant": "8", "category": "general_qa", "tokens": 20}
+{"user": "Who turned oil drums into steel drums for music?", "assistant": "Traditionally, West Indians", "category": "open_qa", "tokens": 41}
+{"user": "What is the fastest train in the world?", "assistant": "Shanghai Maglev in Shanghai, China", "category": "open_qa", "tokens": 38}
+{"user": "What is measured on the Gay-Lussac scale", "assistant": "Alcohol strength", "category": "open_qa", "tokens": 34}
+{"user": "What film won the 1943 Oscar as best film", "assistant": "Casablanca", "category": "open_qa", "tokens": 34}
+{"user": "Identify which animal species is alive or extinct: Repenomamus, Jaguar", "assistant": "Jaguar is alive, Repenomamus is extinct.", "category": "classification", "tokens": 58}
+{"user": "Identify which instrument is string or percussion: Surdo, Kora", "assistant": "Kora is string, Surdo is percussion.", "category": "classification", "tokens": 48}
+{"user": "What is the name of the largest train station in Amsterdam", "assistant": "The largest train station in Amsterdam is called Centraal Station.", "category": "open_qa", "tokens": 54}
+{"user": "Kingsway in India was made in the honour of", "assistant": "George V the Emperor of India", "category": "open_qa", "tokens": 36}
+{"user": "Where is Urumqi?", "assistant": "It's in the in the far northwest of China.", "category": "open_qa", "tokens": 33}
+{"user": "Identify which instrument is string or percussion: Udu, Bulbul tarang", "assistant": "Bulbul tarang is string, Udu is percussion.", "category": "classification", "tokens": 52}
+{"user": "Classify each of the following words as either a noun or a verb", "assistant": "Brian, running, chair, eating, listen, dog", "category": "classification", "tokens": 46}
+{"user": "What is Ad valorem in finance?", "assistant": "If a duty is ad valorem the duty varies with the price of the asset which is being transferred.", "category": "open_qa", "tokens": 54}
+{"user": "How long does it take our sun to orbit the center of our galaxy", "assistant": "230 million years!", "category": "brainstorming", "tokens": 38}
+{"user": "Is Leucascidae a sponge", "assistant": "Leucascidae is a family of calcareous sponges in the order Clathrinida.", "category": "open_qa", "tokens": 55}
+{"user": "Anderson Peters (gold winner) hits the 90 metre mark with a throw of", "assistant": "90.31m", "category": "open_qa", "tokens": 41}
+{"user": "Identify which instrument is string or woodwind: Auto-harp, Saxophone", "assistant": "Auto-harp is string, Saxophone is woodwind.", "category": "classification", "tokens": 62}
+{"user": "What book won the Hugo Award for Best Novel in 1990?", "assistant": "Hyperion by Dan Simmons", "category": "open_qa", "tokens": 41}
+{"user": "What individual has won the most Olympic gold medals in the history of the games?", "assistant": "Michael Phelps has won the most gold medals of all time with 23 golds.", "category": "open_qa", "tokens": 61}
+{"user": "In a bingo game, which number is represented by the phrase \u201ctwo little ducks\u201d?", "assistant": "22", "category": "open_qa", "tokens": 47}
+{"user": "Who wrote the poker mindset", "assistant": "The Poker Mindset was written by Ian Taylor and Matthew Hilger", "category": "open_qa", "tokens": 44}
+{"user": "Tell me whether these are rivers or oceans: Nile, Amazon, Ganges, Hudson, Rhine", "assistant": "These are rivers.", "category": "classification", "tokens": 50}
+{"user": "Which is a species of fish? Pike or Parrot", "assistant": "Pike", "category": "classification", "tokens": 29}
+{"user": "United Nation General Assembly has declared the year 2023 as", "assistant": "The International Year of Millet", "category": "open_qa", "tokens": 46}
+{"user": "Which characters belong to DC or Marvel Universe? Namor, Aquaman", "assistant": "Aquaman is DC, Namor is Marvel", "category": "classification", "tokens": 54}
+{"user": "Who prepares the Global Hunger Index?", "assistant": "Global Hunger Index is jointly prepared by Welhunger Life and Concern Worldwide", "category": "open_qa", "tokens": 62}
+{"user": "What are the words of House Stark?", "assistant": "\"Winter is Coming\"", "category": "open_qa", "tokens": 28}
+{"user": "Where is the best place to get married", "assistant": "In nature", "category": "general_qa", "tokens": 22}
+{"user": "Identify which instrument is string or percussion: Sheker, Taishogoto", "assistant": "Taishogoto is string, Sheker is percussion.", "category": "classification", "tokens": 52}
+{"user": "What are some of the best business podcast to listen to?", "assistant": "Planet Money, The Prof G Pod, Women & Money, The Indicator", "category": "brainstorming", "tokens": 59}
+{"user": "The only known monotremes in the animal kingdom are the echidna and which other creature?", "assistant": "The platypus.", "category": "open_qa", "tokens": 48}
+{"user": "The latest Gold Medal was won by Neeraj Chopra in", "assistant": "Diamond League Final, Zurich", "category": "open_qa", "tokens": 45}
+{"user": "Where is Rihanna from?", "assistant": "The artist known as Rihanna was born on the island of Barbados.", "category": "open_qa", "tokens": 44}
+{"user": "Which characters belong to DC or Marvel Universe? Superman, Thor", "assistant": "Thor is Marvel, Superman is DC", "category": "classification", "tokens": 52}
+{"user": "In the series A Song of Ice and Fire, who is the founder of House Bulwer?", "assistant": "Bors the Breaker", "category": "open_qa", "tokens": 43}
+{"user": "Identify which car manufacturer is Italian or American: Fiat, Dodge", "assistant": "Dodge is American, Fiat is Italian", "category": "classification", "tokens": 58}
+{"user": "What should I do if I consume a household cleaner?", "assistant": "You should contact your local poison control who can give you medical advice", "category": "open_qa", "tokens": 50}
+{"user": "Identify which instrument is string or percussion: Ranat thum, Tumbi", "assistant": "Tumbi is string, Ranat thum is percussion.", "category": "classification", "tokens": 52}
+{"user": "Identify which instrument is string or percussion: Babendil, Bowed guitar", "assistant": "Bowed guitar is string, Babendil is percussion.", "category": "classification", "tokens": 52}
+{"user": "What is the smallest state in the USA?", "assistant": "Rhode Island", "category": "open_qa", "tokens": 30}
+{"user": "What are some languages spoken in Mexico?", "assistant": "Some languages spoken in Mexico are Spanish, Nahuatl and Mayan languages", "category": "open_qa", "tokens": 64}
+{"user": "Please describe a fantasy animal", "assistant": "An unicorn, a white horse like animal with a horn in the forehead", "category": "creative_writing", "tokens": 46}
+{"user": "Identify which instrument is string or percussion: Steelpan, Krar", "assistant": "Krar is string, Steelpan is percussion.", "category": "classification", "tokens": 50}
+{"user": "What is the best place to visit in India", "assistant": "Sikim\nMunnar\nLadakh\nJaipur\nAlyppie", "category": "brainstorming", "tokens": 44}
+{"user": "Identify which animal species is alive or extinct: Pliosaur, Marine Iguana", "assistant": "Pliosaur is extinct, Marine Iguana is alive.", "category": "classification", "tokens": 64}
+{"user": "What type of diet does Dr. Michael Greger advocate for?", "assistant": "Dr. Michael Greger advocates for a whole foods plant based diet.", "category": "open_qa", "tokens": 55}
+{"user": "Name 5 possible fuel sources for a futuristic spaceship", "assistant": "Ion fusion, hyper drive, flux capacitator, solar sails, alien venom", "category": "brainstorming", "tokens": 64}
+{"user": "What nationality was Morse inventor of the famous code", "assistant": "American", "category": "open_qa", "tokens": 33}
+{"user": "Tell me 5 best Tom Hanks movies of all time.", "assistant": "Forrest Gump, Saving Private Ryan, Apollo 13, Catch Me If You Can, Big.", "category": "brainstorming", "tokens": 64}
+{"user": "Who is the star of the movie Breakfast at Tiffany's?", "assistant": "Audrey Hepburn starred in Breakfast at Tiffany's", "category": "open_qa", "tokens": 60}
+{"user": "Cuzco, Machu Pichu is a famous place located in which country?", "assistant": "Peru", "category": "open_qa", "tokens": 36}
+{"user": "What is the capital of Spain and what is it's population?", "assistant": "The capital of Spain is Madrid and it has approximately 3.4 million people", "category": "open_qa", "tokens": 55}
+{"user": "who is tamil nadu super star ?", "assistant": "In Tamil Nadu, Superstar is Rajinikanth and he is one of the popular film stars.", "category": "open_qa", "tokens": 60}
+{"user": "Identify which animal species is alive or extinct: Eryops, Bluefin Tuna", "assistant": "Bluefin Tuna is alive, Eryops is extinct.", "category": "classification", "tokens": 62}
+{"user": "Which Italian tractor maker tried making cars in 1960s", "assistant": "Ferruchio Lamborghini", "category": "open_qa", "tokens": 42}
+{"user": "Who opens episodes of The FBI Files with an introductory narration?", "assistant": "James Kallstrom, former head of the FBI New York office.", "category": "open_qa", "tokens": 60}
+{"user": "What entree is associated with American Thanksgiving?", "assistant": "The traditional main meal for an American Thanksgiving is a Turkey", "category": "open_qa", "tokens": 61}
+{"user": "What does the Latin phrase mea culpa mean in English?", "assistant": "Mea culpa means \u201cmy fault\u201d in English.", "category": "open_qa", "tokens": 50}
+{"user": "What year did World War 2 end?", "assistant": "1945", "category": "open_qa", "tokens": 23}
+{"user": "How many times Lewis Hamilton won the F1 Championship ?", "assistant": "7 times", "category": "brainstorming", "tokens": 35}
+{"user": "What is the best tea  near Bangalore", "assistant": "Munnar and Kunnar is the best tea produced near Bangalore", "category": "brainstorming", "tokens": 42}
+{"user": "How long does it take to get to mars?", "assistant": "About 7 months.", "category": "general_qa", "tokens": 29}
+{"user": "Name the novel for which Douglas Stuart won the Booker.", "assistant": "Shuggie Bain", "category": "open_qa", "tokens": 36}
+{"user": "List five titles by Veronica Roth.", "assistant": "Divergent, Allegiant, Insurgent, Carve the Mark, Chosen Ones", "category": "open_qa", "tokens": 57}
+{"user": "Who is best Alexa or Siri", "assistant": "Alexa has more power as it can be connected most of the 3rd party devices where Siri has it's own eco system to work", "category": "brainstorming", "tokens": 63}
+{"user": "Why do people drink coffee in the morning?", "assistant": "Drinking coffee helps people stay awake and get energy", "category": "general_qa", "tokens": 43}
+{"user": "In which years did the Women's England cricket team win the world cup", "assistant": "1973\n1993\n2009\n2017", "category": "brainstorming", "tokens": 46}
+{"user": "What generation is the best generation?", "assistant": "None, all are flawed.", "category": "open_qa", "tokens": 28}
+{"user": "Identify which instrument is string or percussion: Binzasara, Calabrian Lira", "assistant": "Calabrian Lira is string, Binzasara is percussion.", "category": "classification", "tokens": 62}
+{"user": "What is a lakehouse?", "assistant": "A lakehouse is a new, open architecture that combines the best elements of data lakes and data warehouses.", "category": "open_qa", "tokens": 61}
+{"user": "In music, what key is the relative minor to the key of B major?", "assistant": "G# minor is B major's relative minor.", "category": "open_qa", "tokens": 47}
+{"user": "why wax snowboard?", "assistant": "Waxing snowboard improves the speed of the skiing by reducing friction", "category": "open_qa", "tokens": 50}
+{"user": "Who said \"Public service is my motto\"", "assistant": "Al Capone", "category": "open_qa", "tokens": 30}
+{"user": "What is the capital of Maine?", "assistant": "Augusta is the capital of Maine", "category": "open_qa", "tokens": 31}
+{"user": "Who is the primary male protagonist on the TV show \"The X-Files\"?", "assistant": "Special Agent Fox William Mulder", "category": "open_qa", "tokens": 53}
+{"user": "What is Jon Snow's true name?", "assistant": "Aegon Targaryen", "category": "open_qa", "tokens": 31}
+{"user": "Who ordered John the Baptists execution", "assistant": "King Herod", "category": "open_qa", "tokens": 27}
+{"user": "Identify which animal species is alive or extinct: Hovasaurus, Green Turtle", "assistant": "Green Turtle is alive, Hovasaurus is extinct.", "category": "classification", "tokens": 62}
+{"user": "I follow you all the time and copy your every move, but you can\u2019t touch me or catch me. What am I?", "assistant": "I am your shadow.", "category": "open_qa", "tokens": 48}
+{"user": "Identify which instrument is string or percussion: Pellet drum, Rajao", "assistant": "Rajao is string, Pellet drum is percussion", "category": "classification", "tokens": 53}
+{"user": "What is a group of cats called?", "assistant": "A group of cats is called a clowder.", "category": "open_qa", "tokens": 34}
+{"user": "Which is a species of fish? Bombay duck or Bombay Sapphire", "assistant": "Bombay duck", "category": "classification", "tokens": 42}
+{"user": "Why was the model T only produced in black?", "assistant": "Henry Ford produced the model T only in black because the black paint available at the time was the fastest to dry.", "category": "open_qa", "tokens": 59}
+{"user": "What is the tallest mountain in Colorado?", "assistant": "Mount Elbert is the tallest mountain in Colorado standing at 14,439 feet", "category": "open_qa", "tokens": 56}
+{"user": "How many miles per year does the average person drive?", "assistant": "13,500", "category": "open_qa", "tokens": 29}
+{"user": "Which is a species of fish? Turbot or Turbo", "assistant": "Turbot", "category": "classification", "tokens": 33}
+{"user": "Identify which instrument is string or percussion: Sounding stone, Cobza", "assistant": "Cobza is string, Sounding stone is percussion.", "category": "classification", "tokens": 54}
+{"user": "In Paul Simon's famous song, how many different ways are there to leave your lover?", "assistant": "Paul Simon tells us there are fifty ways to leave your lover.", "category": "general_qa", "tokens": 62}
+{"user": "Which U.S president had a home called The Hermitage?", "assistant": "Andrew Jackson", "category": "open_qa", "tokens": 35}
+{"user": "Which is a species of fish? Blowfish or Toucan", "assistant": "Blowfish", "category": "classification", "tokens": 35}
+{"user": "Where are the headquarters of FATF", "assistant": "FATF has headquarters in Paris, France", "category": "open_qa", "tokens": 38}
+{"user": "Which characters belong to DC or Marvel Universe? Electro, Black Lightning", "assistant": "Electro is Marvel, Black Lightning is DC", "category": "classification", "tokens": 60}
+{"user": "How many innings are played in a professional baseball game?", "assistant": "Nine innings are played in a professional baseball game.", "category": "open_qa", "tokens": 51}
+{"user": "How did Abraham Lincoln die?", "assistant": "Abraham Lincoln was assassinated during a play in Ford's Theater while serving as President", "category": "open_qa", "tokens": 57}
+{"user": "Which of these is not like the other?  Baseball, basketball, rock, puck,", "assistant": "rock", "category": "classification", "tokens": 38}
+{"user": "Who was the Italian dictator responsible for introducing fascism to Italy and joining the Axis in World War 2?", "assistant": "Benito Mussolini", "category": "open_qa", "tokens": 62}
+{"user": "In what city was the first season of MTV's The Real World filmed?", "assistant": "The first season of MTV's The Real World was filmed in New York.", "category": "open_qa", "tokens": 63}
+{"user": "In the series A Song of Ice and Fire, who is the founder of House Qoherys?", "assistant": "Quenton Qoherys", "category": "open_qa", "tokens": 49}
+{"user": "What is the tallest tree in the world", "assistant": "Coastal redwood (Sequoia sempervirens)", "category": "open_qa", "tokens": 45}
+{"user": "Name some of the popular gaming consoles in the 2020s", "assistant": "PlayStation 5, Xbox series X, Nintendo Switch, and Steam Deck", "category": "open_qa", "tokens": 63}
+{"user": "Which is a species of fish? Koi or Toy", "assistant": "Koi", "category": "classification", "tokens": 29}
+{"user": "How many rings on the Olympic flag", "assistant": "Five", "category": "open_qa", "tokens": 23}
+{"user": "Who is the winner of Abel Prize 2022 ?", "assistant": "Dennis Parness Sullivan(American Mathematician)", "category": "open_qa", "tokens": 55}
+{"user": "Which Dutch artist painted \u201cGirl with a Pearl Earring\u201d?", "assistant": "Vermeer", "category": "open_qa", "tokens": 43}
+{"user": "Identify which instrument is string or percussion: Kulintang, Tamburitza", "assistant": "Tamburitza is string, Kulintang is percussion.", "category": "classification", "tokens": 56}
+{"user": "Who was the American president for the majority of WWII?", "assistant": "FDR was the American president for most of the second World War", "category": "open_qa", "tokens": 53}
+{"user": "What is the oldest type of flight technology?", "assistant": "Hot air balloons", "category": "open_qa", "tokens": 36}
+{"user": "Identify which instrument is string or percussion: Kendang, Gekkin", "assistant": "Gekkin is string, Kendang is percussion.", "category": "classification", "tokens": 48}
+{"user": "Identify which instrument is string or percussion: Timbal, Lotar", "assistant": "Lotar is string, Timbal is percussion.", "category": "classification", "tokens": 46}
+{"user": "What is the University of Texas mascot?", "assistant": "The University of Texas mascot is a longhorn.", "category": "open_qa", "tokens": 48}
+{"user": "Before Miley Cyrus recorded \"Wrecking Ball,\" it was offered to which singer?", "assistant": "Beyonce.", "category": "open_qa", "tokens": 45}
+{"user": "Give me a comma separated list of stone fruit I could buy at the market", "assistant": "Plums, Apricots, Peaches, Nectarines, Pluots", "category": "brainstorming", "tokens": 62}
+{"user": "In the series A Song of Ice and Fire, who is the founder of House Plowman?", "assistant": "Pate the Plowman", "category": "open_qa", "tokens": 45}
+{"user": "What is the new  record of Javelin throw made by Neeraj Chopra", "assistant": "89.94 m", "category": "open_qa", "tokens": 38}
+{"user": "what is the capital of China?", "assistant": "The capital of China is Beijing.", "category": "open_qa", "tokens": 26}
+{"user": "What are the best social media sites", "assistant": "Twitter, facebook, tiktok, snapchat", "category": "brainstorming", "tokens": 44}
+{"user": "What are the top largest economies in the world?", "assistant": "The United States\nChina\nJapan\nGermany", "category": "brainstorming", "tokens": 40}
+{"user": "Identify which animal species is alive or extinct: Shastasaurus, Arctic Fox", "assistant": "Arctic Fox is alive, Shastasaurus is extinct.", "category": "classification", "tokens": 64}
+{"user": "where does the word dynamite come from?", "assistant": "The greek word for Power is where dynamite originates from", "category": "open_qa", "tokens": 41}
+{"user": "Where was the beer Yuengling founded?", "assistant": "Pennsylvania", "category": "open_qa", "tokens": 31}
+{"user": "What are three cities on the west coast of Florida?", "assistant": "Three cities on the west coast of Florida are Naples, Tampa, and Sarasota.", "category": "open_qa", "tokens": 62}
+{"user": "Why Bollywood is so famous", "assistant": "Because of all famous actor and female actor and their famous Bollywood movies which earns billions of Rupees", "category": "brainstorming", "tokens": 59}
+{"user": "Identify which instrument is string or percussion: Sakara, Cavaquinho", "assistant": "Cavaquinho is string, Sakara is percussion.", "category": "classification", "tokens": 58}
+{"user": "How do you make the color green out of other colors?", "assistant": "You can make green by mixing blue and yellow together", "category": "open_qa", "tokens": 45}
+{"user": "Hugh Lofting created which famous character", "assistant": "Doctor Dolittle", "category": "open_qa", "tokens": 30}
+{"user": "What climate are cacti typically found in?", "assistant": "Cacti are plants that are specialized for growing in desert climates.", "category": "open_qa", "tokens": 50}
+{"user": "5 best source of water", "assistant": "Rain\nGlacier\nunder ground water\nplants\nMountain snow", "category": "brainstorming", "tokens": 38}
+{"user": "Who wrote Dr Zhivago", "assistant": "Boris Pasternak", "category": "open_qa", "tokens": 26}
+{"user": "Who was the first president of the United States?", "assistant": "George Washington", "category": "open_qa", "tokens": 29}
+{"user": "Identify which instrument is string or percussion: Thattai, Tanpura", "assistant": "Tanpura is string, Thattai is percussion.", "category": "classification", "tokens": 50}
+{"user": "In the series A Song of Ice and Fire, who is the founder of House Rowan?", "assistant": "Rowan Gold-Tree", "category": "open_qa", "tokens": 43}
+{"user": "Which is a species of fish? Snapper or Tapper", "assistant": "Snapper", "category": "classification", "tokens": 32}
+{"user": "Are these cities or countries: Tokyo, Riyadh, Florence, Monteverde, Nafplio", "assistant": "cities", "category": "classification", "tokens": 53}
+{"user": "Who spoke at NYU's 2022 commencement?", "assistant": "Taylor Swift spoke at NYU's 2022 commencement.", "category": "open_qa", "tokens": 53}
+{"user": "What color do most people perceive the sky to be on a sunny day?", "assistant": "Most people perceive the sky to be blue on a sunny day.", "category": "open_qa", "tokens": 56}
+{"user": "What kind of dog breed do you get when you mate a poodle with an old english sheep dog?", "assistant": "sheepadoodle", "category": "open_qa", "tokens": 42}
+{"user": "Identify which car manufacturer is German or American: Ford, Brabus", "assistant": "Brabus is German, Ford is American", "category": "classification", "tokens": 58}
+{"user": "Who were King Aenys I Targaryen's children?", "assistant": "Aegon, Viserys, Jaehaerys, Rhaena, Alysanne, Vaella", "category": "open_qa", "tokens": 61}
+{"user": "What is a Hummum", "assistant": "Turkish bath", "category": "open_qa", "tokens": 23}
+{"user": "What is the best Engineering college in Bangalore?", "assistant": "1. RV college of Engineering\n2. PEST University\n3. Dayanand Sagar", "category": "brainstorming", "tokens": 57}
+{"user": "In a website browser address bar, what does \u201cwww\u201d stand for?", "assistant": "World Wide Web", "category": "open_qa", "tokens": 45}
+{"user": "Which Super Bowl Halftime Show performer was upstaged by a dancing shark?", "assistant": "Katy Perry.", "category": "open_qa", "tokens": 47}
+{"user": "What are three capital cities in South America?", "assistant": "Three capital cities in South America are Montevideo, Quito, and Lima.", "category": "open_qa", "tokens": 59}
+{"user": "Marburg Virus Disease belongs to the same family as", "assistant": "Ebola", "category": "open_qa", "tokens": 32}
+{"user": "On which day did Theodore Roosevelt lose both his first wife and his mother?", "assistant": "February 14, 1884.", "category": "open_qa", "tokens": 46}
+{"user": "Test", "assistant": "Mike", "category": "creative_writing", "tokens": 14}
+{"user": "Name an old wives tale", "assistant": "Swallowing gum will cause it to stick to your stomach for seven years. This is not true and is considered an old wives' tale", "category": "open_qa", "tokens": 57}
+{"user": "On what day did the invasion of Normandy, France occur in World War II?", "assistant": "June 6, 1944", "category": "open_qa", "tokens": 41}
+{"user": "Which is a species of fish? Pickerel or Pickle", "assistant": "Pickerel", "category": "classification", "tokens": 34}
+{"user": "How many colors are there in a rainbow.", "assistant": "Seven", "category": "open_qa", "tokens": 26}
+{"user": "What is R language?", "assistant": "R is a language and environment for statistical computing and graphics.", "category": "open_qa", "tokens": 44}
+{"user": "Angelo Scicilano better know as who", "assistant": "Charles Atlas", "category": "open_qa", "tokens": 29}
+{"user": "Which US city is best known for its Mardi Gras celebrations?", "assistant": "New Orleans in Louisiana", "category": "open_qa", "tokens": 44}
+{"user": "What is the best way to lose weight?", "assistant": "Cut carbs, calorie deficit.", "category": "brainstorming", "tokens": 35}
+{"user": "Why do we love green", "assistant": "Because Green is good for our eyes. and that makes our life pretty", "category": "brainstorming", "tokens": 38}
+{"user": "What video beat \"Thriller\" for Video of the Year at the first-ever MTV Video Music Awards?", "assistant": "The Cars, \"You Might Think\"", "category": "open_qa", "tokens": 59}
+{"user": "Identify which instrument is string or percussion: Ikembe, Cimbalom", "assistant": "Cimbalom is string, Ikembe is percussion.", "category": "classification", "tokens": 50}
+{"user": "What are the top three most popular collectible cardgames?", "assistant": "1. Magic:  The Gathering\n2. Pokemon\n3. Yu-Gi-Oh!", "category": "brainstorming", "tokens": 53}
+{"user": "What is the shape of the Earth?", "assistant": "The general shape of the planet is a sphere", "category": "open_qa", "tokens": 34}

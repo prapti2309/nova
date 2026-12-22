@@ -1,0 +1,112 @@
+{
+  "evaluation_id": "rag_eval_08e",
+  "documents_count": 12,
+  "queries_total": 24,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimension": 384,
+  "timing": {
+    "warm_load_s": 19.703,
+    "extract_chunk_index_12_docx_s": 0.422
+  },
+  "keyword_k3": {
+    "hit_rate@3": 1.0,
+    "mrr@3": 0.875,
+    "unanswerable_no_result_accuracy": 0.375,
+    "unanswerable_fpr": 0.625
+  },
+  "semantic_k3": {
+    "0.25": {
+      "hit_rate@3": 1.0,
+      "mrr@3": 1.0,
+      "unanswerable_no_result_accuracy": 1.0,
+      "unanswerable_fpr": 0.0
+    },
+    "0.30": {
+      "hit_rate@3": 1.0,
+      "mrr@3": 1.0,
+      "unanswerable_no_result_accuracy": 1.0,
+      "unanswerable_fpr": 0.0
+    },
+    "0.35": {
+      "hit_rate@3": 0.9375,
+      "mrr@3": 0.9375,
+      "unanswerable_no_result_accuracy": 1.0,
+      "unanswerable_fpr": 0.0
+    }
+  },
+  "context_assembly_verified": true,
+  "manifest": [
+    {
+      "filename": "01_transformer.docx",
+      "sha256": "cac5547b0bb23c7574fb72f91ce24c3668185623cf9219dd083b9edbbfb894d8",
+      "bytes": 445,
+      "chunks": 1
+    },
+    {
+      "filename": "02_security.docx",
+      "sha256": "0997ee66828689c386e33f11b816eb9c4b06fd1ded4e3368b2638d941acf1c60",
+      "bytes": 446,
+      "chunks": 1
+    },
+    {
+      "filename": "03_refunds.docx",
+      "sha256": "6665f9d0957d458c3df6acbec0259c8a4ba6394ec9df76a9090ec60ae75b9e90",
+      "bytes": 427,
+      "chunks": 1
+    },
+    {
+      "filename": "04_finance.docx",
+      "sha256": "9232ae168cf7a7c5a843e3ba07fe663eccb834f159e656f1dee71ec46ca414da",
+      "bytes": 439,
+      "chunks": 1
+    },
+    {
+      "filename": "05_biology.docx",
+      "sha256": "b8982d1fa06652e25ced5bba1aee53b00bcb67421aff9c33ee4b3982b778c62f",
+      "bytes": 419,
+      "chunks": 1
+    },
+    {
+      "filename": "06_physics.docx",
+      "sha256": "1575ecdb59dbda47a86e720f46bc98aeea0f46978e3f5797e2c184c47ef43f57",
+      "bytes": 418,
+      "chunks": 1
+    },
+    {
+      "filename": "07_math.docx",
+      "sha256": "f5834ab79f9bf4bb87cac9de14765526b26abdb2b5d2ea6e42b84dd43aa2e45a",
+      "bytes": 437,
+      "chunks": 1
+    },
+    {
+      "filename": "08_history.docx",
+      "sha256": "6dc58b4576b0ff8fbe198378c7c6d244958c6f31be6d3159f035dfa2958bbf1a",
+      "bytes": 431,
+      "chunks": 1
+    },
+    {
+      "filename": "09_geography.docx",
+      "sha256": "b7bb95c80991502f8e58366e3c8ea8edee1af72fa495e4e2dc66afd3a19adcb3",
+      "bytes": 418,
+      "chunks": 1
+    },
+    {
+      "filename": "10_legal.docx",
+      "sha256": "66094807b74536472d17e9e748595fefb11fa8dadfd9945adbebfbcc0bc4d371",
+      "bytes": 431,
+      "chunks": 1
+    },
+    {
+      "filename": "11_ops.docx",
+      "sha256": "c0181fd028c6a01d4bebaa5e9a1cabb12e4cce69934a3265344ca2a5b7b921fa",
+      "bytes": 448,
+      "chunks": 1
+    },
+    {
+      "filename": "12_hr.docx",
+      "sha256": "8de26f4a15d6aa0a2dc4bc8e37b14b6838bbc44e26323324c8935be6b4fed7f8",
+      "bytes": 439,
+      "chunks": 1
+    }
+  ]
+}

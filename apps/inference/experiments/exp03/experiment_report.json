@@ -1,0 +1,65 @@
+{
+  "experiment_id": "exp03",
+  "created_at": "2026-12-22T11:39:35.119777+00:00",
+  "total_params": 430752,
+  "vocab_size": 512,
+  "tokenizer_sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d",
+  "best_checkpoint_sha256": "169b97112aceca6148c98c9b0b1c24c2cec7bbb51cbd0ca42e101d0ed1d2fdc5",
+  "ram_before_mb": 935.7,
+  "ram_after_mb": 635.1,
+  "dataset_manifest": {
+    "dataset_id": "nova-exp03-unique-cc0",
+    "version": "1.0.0",
+    "licence": "CC0-1.0 (original authored technical prose)",
+    "contains_user_data": false,
+    "train_unique_sentences": 102,
+    "eval_unique_sentences": 32,
+    "overlap_count": 0,
+    "train_sha256": "c57f2e28377abbd944726f72483dda1e18456d1251c0bd7bc435aef9c41f68db",
+    "eval_sha256": "d0bac58303f0646149df6e04f9df6a9083c8487d6c4c52d731b0f05c773b2f39"
+  },
+  "training_summary": {
+    "final_step": 160,
+    "train_loss": 4.166917,
+    "val_loss": 4.912665,
+    "perplexity": 136.0013,
+    "best_val_loss": 4.912665,
+    "tokens_processed": 9920,
+    "elapsed_seconds": 15.438,
+    "device": "cpu",
+    "checkpoint_dir": "C:\\Users\\PRAPS\\Desktop\\gpt\\apps\\inference\\experiments\\exp03\\checkpoints",
+    "cancelled": false,
+    "rng_restored": false
+  },
+  "held_out_evaluation": {
+    "timestamp": "2026-12-22T11:39:33.139901+00:00",
+    "evaluation_type": "held_out_lm",
+    "checkpoint_sha256": "169b97112aceca6148c98c9b0b1c24c2cec7bbb51cbd0ca42e101d0ed1d2fdc5",
+    "tokenizer_sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d",
+    "global_step": 160,
+    "device": "cpu",
+    "seed": 42,
+    "token_count": 1116,
+    "eval_loss": 4.912665,
+    "perplexity": 136.0013,
+    "top1_accuracy": 0.12276,
+    "top5_accuracy": 0.271505,
+    "elapsed_seconds": 0.407,
+    "tokens_per_second": 2742.01,
+    "disclaimer": "Automatic language-model metrics do not prove semantic understanding."
+  },
+  "samples": [
+    {
+      "prompt": "Language models predict",
+      "generated": "etect uns. Et reest. urorings."
+    },
+    {
+      "prompt": "Checkpoints store model",
+      "generated": "s safeldamteest. urorings."
+    },
+    {
+      "prompt": "Retrieval-augmented generation",
+      "generated": ". uns. Emteest. urorings."
+    }
+  ]
+}

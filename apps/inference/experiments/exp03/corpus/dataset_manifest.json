@@ -1,0 +1,11 @@
+{
+  "dataset_id": "nova-exp03-unique-cc0",
+  "version": "1.0.0",
+  "licence": "CC0-1.0 (original authored technical prose)",
+  "contains_user_data": false,
+  "train_unique_sentences": 102,
+  "eval_unique_sentences": 32,
+  "overlap_count": 0,
+  "train_sha256": "c57f2e28377abbd944726f72483dda1e18456d1251c0bd7bc435aef9c41f68db",
+  "eval_sha256": "d0bac58303f0646149df6e04f9df6a9083c8487d6c4c52d731b0f05c773b2f39"
+}

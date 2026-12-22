@@ -1,0 +1,128 @@
+{
+  "experiment_id": "exp10",
+  "created_at": "2026-12-22T14:51:22.513183+00:00",
+  "licence": "CC BY-SA 3.0 (databricks/databricks-dolly-15k)",
+  "ram_before_mb": 1534.7,
+  "ram_after_mb": 1336.0,
+  "training_summary": {
+    "final_step": 1000,
+    "final_sft_loss": 3.687614,
+    "examples_used": 2000,
+    "elapsed_seconds": 52.094,
+    "cancelled": false,
+    "sft_masked": true
+  },
+  "best_checkpoint_sha256": "f9dcea98b2144a16b5d0884a0930d1915f26f754d24173b8c4fceb9abbce0fa1",
+  "sft_loss_exp05_val": {
+    "tokens": 3177,
+    "mean_sft_loss": 6.640869
+  },
+  "sft_loss_exp05_test": {
+    "tokens": 3250,
+    "mean_sft_loss": 6.61394
+  },
+  "sft_loss_exp10_val": {
+    "tokens": 3177,
+    "mean_sft_loss": 5.169454
+  },
+  "sft_loss_exp10_test": {
+    "tokens": 3250,
+    "mean_sft_loss": 5.128251
+  },
+  "bench_exp05": {
+    "unique_outputs": 6,
+    "eos_stop_rate": 0.0,
+    "samples": [
+      {
+        "id": "A1",
+        "category": "language_generation",
+        "prompt": "Once upon a time in a quiet valley,",
+        "output": "\"I's a little tin. \"I's a little tin. \"I's a little",
+        "eos_stopped": false
+      },
+      {
+        "id": "A2",
+        "category": "language_generation",
+        "prompt": "The weather turned cold and the wind",
+        "output": "\"I's a ro, and she was a little tin. \"I's a little tin",
+        "eos_stopped": false
+      },
+      {
+        "id": "B1",
+        "category": "conversational",
+        "prompt": "Hello! How are you doing today?",
+        "output": "\"I's a little tin. \"I's a little tin. \"I's a little",
+        "eos_stopped": false
+      },
+      {
+        "id": "B2",
+        "category": "conversational",
+        "prompt": "Thank you for explaining that clearly.",
+        "output": "\"I's a little tin. \"I's a little tin. \"I's a little",
+        "eos_stopped": false
+      },
+      {
+        "id": "C1",
+        "category": "instruction",
+        "prompt": "List three primary colors.",
+        "output": "\"I's a ro, and the same a ro, and she was a little tin. \"",
+        "eos_stopped": false
+      },
+      {
+        "id": "C2",
+        "category": "instruction",
+        "prompt": "Answer in one word: what color is the sky?",
+        "output": "\"I's a ro, and she was a ro, and she was a little tin. \"",
+        "eos_stopped": false
+      }
+    ]
+  },
+  "bench_exp10": {
+    "unique_outputs": 3,
+    "eos_stop_rate": 0.583,
+    "samples": [
+      {
+        "id": "A1",
+        "category": "language_generation",
+        "prompt": "Once upon a time in a quiet valley,",
+        "output": "Bo is string, Man is string, Man is string, Man is string,",
+        "eos_stopped": false
+      },
+      {
+        "id": "A2",
+        "category": "language_generation",
+        "prompt": "The weather turned cold and the wind",
+        "output": "Bo",
+        "eos_stopped": true
+      },
+      {
+        "id": "B1",
+        "category": "conversational",
+        "prompt": "Hello! How are you doing today?",
+        "output": "The sy, Man is string, Man is string, Man is string, Man",
+        "eos_stopped": false
+      },
+      {
+        "id": "B2",
+        "category": "conversational",
+        "prompt": "Thank you for explaining that clearly.",
+        "output": "Bo",
+        "eos_stopped": true
+      },
+      {
+        "id": "C1",
+        "category": "instruction",
+        "prompt": "List three primary colors.",
+        "output": "Bo",
+        "eos_stopped": true
+      },
+      {
+        "id": "C2",
+        "category": "instruction",
+        "prompt": "Answer in one word: what color is the sky?",
+        "output": "Bo",
+        "eos_stopped": true
+      }
+    ]
+  }
+}

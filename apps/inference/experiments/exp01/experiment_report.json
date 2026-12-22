@@ -1,0 +1,26 @@
+{
+  "corpus_bytes": 16175,
+  "corpus_chars": 15975,
+  "total_tokens": 8475,
+  "splits_dedup": {
+    "total": 200,
+    "duplicates": 192,
+    "train": 6,
+    "val": 2
+  },
+  "tokenizer_sha256": "42bdd3c08de5ed7aa08e3b8552fecfb2770db23b4133550d8de043c34b089d83",
+  "total_params": 114752,
+  "trainable_params": 114752,
+  "metrics": {
+    "final_step": 40,
+    "train_loss": 2.458450198173523,
+    "val_loss": 2.3406769099988436,
+    "tokens_processed": 4960,
+    "elapsed_seconds": 1.329,
+    "device": "cpu"
+  },
+  "best_checkpoint": "experiments\\exp01\\checkpoints\\best.pt",
+  "best_val_loss": 2.3406769099988436,
+  "sample_prompt": "N.O.V.A. is an",
+  "sample_generated": "s bef-onform, cross is ane"
+}

@@ -1,0 +1,39 @@
+{
+  "dataset_id": "nova-exp10-dolly15k-fit64",
+  "source": "databricks/databricks-dolly-15k",
+  "source_url": "https://huggingface.co/datasets/databricks/databricks-dolly-15k",
+  "licence": "CC BY-SA 3.0",
+  "raw_bytes": 13085339,
+  "raw_sha256": "2df9083338b4abd6bceb5635764dab5d833b393b55759dffb0959b6fcbf794ec",
+  "raw_records": 15011,
+  "kept_fit64_unique": 2354,
+  "unique_responses": 2323,
+  "categories": {
+    "open_qa": 1294,
+    "classification": 654,
+    "brainstorming": 287,
+    "general_qa": 94,
+    "creative_writing": 25
+  },
+  "tokenizer_v3_sha256": "77142467a0d63ff95e572755739ef8e3a9b2ef097c5e7c7109f2597c4d971a3a",
+  "splits": {
+    "train": {
+      "count": 2000,
+      "tokens": 93517,
+      "bytes": 326146,
+      "sha256": "497028ecb6678885cb0f6186f42fc2c4b83e054bb1cd3b9818fa30099d77ead0"
+    },
+    "val": {
+      "count": 176,
+      "tokens": 8114,
+      "bytes": 28264,
+      "sha256": "9ebf9b0a5e0fe27672f7770c4a962268d8fad02e6260dd86b050b6193ff9567f"
+    },
+    "test": {
+      "count": 178,
+      "tokens": 8209,
+      "bytes": 28898,
+      "sha256": "23128263b7737a46e64647f008b375105f4910da27faf84fb4f05d3ff0430986"
+    }
+  }
+}

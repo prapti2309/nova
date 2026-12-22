@@ -1,0 +1,8 @@
+{
+  "final_step": 1000,
+  "final_sft_loss": 7.112942,
+  "examples_used": 1584,
+  "elapsed_seconds": 43.672,
+  "cancelled": false,
+  "sft_masked": true
+}

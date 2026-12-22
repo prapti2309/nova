@@ -1,0 +1,114 @@
+{
+  "experiment_id": "exp04",
+  "resumed_from_step": 49,
+  "created_at": "2026-12-22T13:26:06.865250+00:00",
+  "total_params": 430752,
+  "tokenizer_sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d",
+  "best_checkpoint_sha256": "3138281a8e6e3fff12abd666df7f2dcb2a51221539c514cca00870e4d4b051b5",
+  "latest_checkpoint_sha256": "29ecbae422ac6e712dec7d6d59dcc5783ea26bf012e041d0b0daccac69e7a22c",
+  "ram_before_mb": 1347.8,
+  "ram_after_mb": 2139.9,
+  "training_summary": {
+    "final_step": 800,
+    "train_loss": 3.535601,
+    "val_loss": 3.775435,
+    "perplexity": 43.6165,
+    "best_val_loss": 3.775435,
+    "tokens_processed": 93124,
+    "elapsed_seconds": 297.875,
+    "device": "cpu",
+    "checkpoint_dir": "C:\\Users\\PRAPS\\Desktop\\gpt\\apps\\inference\\experiments\\exp04\\checkpoints",
+    "cancelled": false,
+    "rng_restored": true
+  },
+  "eval_best_full_val": {
+    "timestamp": "2026-12-22T13:24:56.307205+00:00",
+    "evaluation_type": "full_val_split",
+    "checkpoint_sha256": "3138281a8e6e3fff12abd666df7f2dcb2a51221539c514cca00870e4d4b051b5",
+    "tokenizer_sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d",
+    "global_step": 800,
+    "device": "cpu",
+    "seed": 42,
+    "token_count": 32550,
+    "eval_loss": 3.635574,
+    "perplexity": 37.9236,
+    "top1_accuracy": 0.19619,
+    "top5_accuracy": 0.451644,
+    "elapsed_seconds": 18.609,
+    "tokens_per_second": 1749.15,
+    "disclaimer": "Automatic language-model metrics do not prove semantic understanding."
+  },
+  "eval_best_full_test": {
+    "timestamp": "2026-12-22T13:25:23.269135+00:00",
+    "evaluation_type": "held_out_test_split",
+    "checkpoint_sha256": "3138281a8e6e3fff12abd666df7f2dcb2a51221539c514cca00870e4d4b051b5",
+    "tokenizer_sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d",
+    "global_step": 800,
+    "device": "cpu",
+    "seed": 42,
+    "token_count": 58838,
+    "eval_loss": 3.788376,
+    "perplexity": 44.1846,
+    "top1_accuracy": 0.174224,
+    "top5_accuracy": 0.423451,
+    "elapsed_seconds": 26.844,
+    "tokens_per_second": 2191.85,
+    "disclaimer": "Automatic language-model metrics do not prove semantic understanding."
+  },
+  "eval_latest_full_test": {
+    "timestamp": "2026-12-22T13:25:54.063714+00:00",
+    "evaluation_type": "held_out_test_split",
+    "checkpoint_sha256": "29ecbae422ac6e712dec7d6d59dcc5783ea26bf012e041d0b0daccac69e7a22c",
+    "tokenizer_sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d",
+    "global_step": 800,
+    "device": "cpu",
+    "seed": 42,
+    "token_count": 58838,
+    "eval_loss": 3.788376,
+    "perplexity": 44.1846,
+    "top1_accuracy": 0.174224,
+    "top5_accuracy": 0.423451,
+    "elapsed_seconds": 30.641,
+    "tokens_per_second": 1920.24,
+    "disclaimer": "Automatic language-model metrics do not prove semantic understanding."
+  },
+  "eval_on_shared_exp03_set": {
+    "timestamp": "2026-12-22T13:25:57.054021+00:00",
+    "evaluation_type": "controlled_exp03_eval_set",
+    "checkpoint_sha256": "3138281a8e6e3fff12abd666df7f2dcb2a51221539c514cca00870e4d4b051b5",
+    "tokenizer_sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d",
+    "global_step": 800,
+    "device": "cpu",
+    "seed": 42,
+    "token_count": 1116,
+    "eval_loss": 5.127161,
+    "perplexity": 168.538,
+    "top1_accuracy": 0.061828,
+    "top5_accuracy": 0.246416,
+    "elapsed_seconds": 0.343,
+    "tokens_per_second": 3253.64,
+    "disclaimer": "Automatic language-model metrics do not prove semantic understanding."
+  },
+  "samples": [
+    {
+      "prompt": "Alice was beginning to get",
+      "default_output": ".  \u2047 I dishe fan aree.  \u2047 I she fe were of",
+      "rep_penalty_1_2_output": ".  \u2047 I dishe fan aree.  \u2047 I say wourp."
+    },
+    {
+      "prompt": "The art of war is",
+      "default_output": "herself but the got aree.  \u2047 I she fe were of",
+      "rep_penalty_1_2_output": "herself but the got aree.  \u2047 I say wou shin"
+    },
+    {
+      "prompt": "Hello, how are you?",
+      "default_output": "s she feld of her sown \u2047 s the could now",
+      "rep_penalty_1_2_output": ".  \u2047 I dis wam a she dofiking the wour  \u2047 "
+    },
+    {
+      "prompt": "Language models predict",
+      "default_output": ".  \u2047 II \u2047  I \u2047 ure she was say here of the n",
+      "rep_penalty_1_2_output": ".  \u2047 I dishe fan are saind \u2047  she here of the n"
+    }
+  ]
+}

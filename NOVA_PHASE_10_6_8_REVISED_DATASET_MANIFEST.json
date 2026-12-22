@@ -1,0 +1,77 @@
+{
+  "dataset_id": "nova-exp04-corpus-v2-5sources-pd",
+  "licence": "Public Domain (Project Gutenberg)",
+  "contains_user_data": false,
+  "tokenizer_sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d",
+  "source_count": 5,
+  "sources": [
+    {
+      "file": "pg11_alice.txt",
+      "raw_bytes": 174311,
+      "raw_sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+      "paragraphs_kept": 120
+    },
+    {
+      "file": "pg132_artofwar.txt",
+      "raw_bytes": 342105,
+      "raw_sha256": "2301ae1ce20875381a316b2fd0ac5ada00f71bacdc732458a11b3674b358e360",
+      "paragraphs_kept": 120
+    },
+    {
+      "file": "pg16_peterpan.txt",
+      "raw_bytes": 288769,
+      "raw_sha256": "6b08714281fe38266a756741e4c62915cda7536c2f78cca501f7fd53f3f445ae",
+      "paragraphs_kept": 120
+    },
+    {
+      "file": "pg1952_wallpaper.txt",
+      "raw_bytes": 52571,
+      "raw_sha256": "20c7788eeae2fe3a0efd51a1f08b6723366a4be0778d65db219149a3522651d4",
+      "paragraphs_kept": 120
+    },
+    {
+      "file": "pg21_aesop.txt",
+      "raw_bytes": 272338,
+      "raw_sha256": "48f2d310226e175250988747ba4c81ff832a218b83c141b38c6dc047a25c1958",
+      "paragraphs_kept": 120
+    }
+  ],
+  "unique_paragraphs": 600,
+  "unk_before_normalization": {
+    "tokens": 123857,
+    "unk_tokens": 4098,
+    "unk_rate": 0.033087
+  },
+  "unk_after_normalization": {
+    "tokens": 123439,
+    "unk_tokens": 3669,
+    "unk_rate": 0.029723
+  },
+  "splits": {
+    "train": {
+      "paragraphs": 510,
+      "bytes": 193219,
+      "sha256": "89157012f71d3f2a0ffddbefe2974d14e7f125b5f1981b26ddbd0abb2d01d015",
+      "tokens": 105635,
+      "unk_tokens": 3304,
+      "unk_rate": 0.031278
+    },
+    "val": {
+      "paragraphs": 45,
+      "bytes": 15666,
+      "sha256": "6dd8a8019be9a8d2fde09cab2bfd05c2b25f0b380ca45cbcddd572f72c4b41d6",
+      "tokens": 8564,
+      "unk_tokens": 198,
+      "unk_rate": 0.02312
+    },
+    "test": {
+      "paragraphs": 45,
+      "bytes": 17245,
+      "sha256": "e1d86bf99368d45f39f0838f7fd9839f0606d78fee361492a73d30dd65dc7bf2",
+      "tokens": 9240,
+      "unk_tokens": 167,
+      "unk_rate": 0.018074
+    }
+  },
+  "total_tokens": 123439
+}

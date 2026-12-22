@@ -1,0 +1,13 @@
+{
+  "config": {
+    "vocab_size": 512,
+    "character_coverage": 1.0,
+    "pad_id": 0,
+    "unk_id": 1,
+    "bos_id": 2,
+    "eos_id": 3,
+    "model_type": "bpe"
+  },
+  "model_file": "tok.model",
+  "sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d"
+}

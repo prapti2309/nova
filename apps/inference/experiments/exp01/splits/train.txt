@@ -1,0 +1,6 @@
+N.O.V.A. is an independent decoder-only Transformer trained from random weights.
+Tokens are converted into dense embeddings before passing through each block.
+Causal attention prevents a token from attending to future positions in a sequence.
+During pretraining the model predicts the next token using cross-entropy loss.
+Validation loss is measured on held-out sequences without updating parameters.
+Checkpoints store model weights, optimizer state, configuration, and tokenizer hash.

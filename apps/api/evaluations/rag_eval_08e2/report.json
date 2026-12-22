@@ -1,0 +1,24 @@
+{
+  "evaluation_id": "rag_eval_08e2",
+  "documents_total": 24,
+  "docx_count": 12,
+  "pdf_count": 12,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimension": 384,
+  "index_24_docs_s": 12.937,
+  "cross_format_top2": [
+    {
+      "filename": "p02_security.pdf",
+      "page_number": 1,
+      "score": 0.8922
+    },
+    {
+      "filename": "02_security.docx",
+      "page_number": null,
+      "score": 0.6446
+    }
+  ],
+  "manual_scope_verified": true,
+  "docx_page_not_fabricated": true,
+  "pdf_page_preserved": true
+}

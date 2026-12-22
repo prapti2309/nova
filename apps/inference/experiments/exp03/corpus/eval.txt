@@ -1,0 +1,32 @@
+Unseen validation sentences reveal whether a model memorizes or generalizes well.
+Consistent tokenization lets engineers compare loss across controlled experiments.
+Regular evaluation detects plateauing progress before wasting compute resources.
+Safe deletion guards prevent removing checkpoints needed by active training jobs.
+Transparent limitations build trust more effectively than exaggerated benchmark claims.
+Separate inference processes isolate heavy tensor operations from web request loops.
+Normalized text removes stray whitespace before splitting corpora into sequences.
+Deduplication keeps repeated boilerplate from inflating apparent dataset diversity.
+License verification confirms legal rights before adding any external corpus.
+Strict isolation keeps experimental models away from production user traffic.
+Parameter counts estimate static weight size before adding optimizer state memory.
+Dynamic range issues are reduced by normalizing hidden vectors in every block.
+Attention masks block future positions during parallel teacher-forced training.
+Evaluation mode disables dropout so predictions remain repeatable across calls.
+Disabling gradient tracking during evaluation saves both memory and compute time.
+Top-1 accuracy counts how often the highest logit matches the target token.
+Top-5 accuracy checks whether the true next token appears among five candidates.
+Latency measurements distinguish prompt processing time from token decoding speed.
+Median statistics resist distortion from occasional operating-system pauses.
+Small controlled runs uncover bugs quickly at negligible hardware cost.
+Immutable reports preserve historical evidence so progress stays auditable.
+Explicit promotion separates research candidates from approved assistant models.
+Database transactions keep metadata updates consistent with stored files.
+Path validation blocks directory traversal attempts on dataset and checkpoint APIs.
+Constant-time comparison avoids timing leaks when checking security tokens.
+Isolated temporary databases keep automated test suites repeatable and clean.
+Accurate status transitions prevent queued jobs from appearing as running early.
+Recoverable checkpoints make unexpected process crashes cheap to resume.
+Clear prompt formatting helps compact models follow concise user instructions.
+Grounded answers quote relevant facts without fabricating missing details.
+Reproducible seeds allow engineers to replay identical training trajectories.
+Honest baselines establish the starting point for every future improvement.

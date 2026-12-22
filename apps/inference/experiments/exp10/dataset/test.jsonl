@@ -1,0 +1,178 @@
+{"user": "Which is a species of fish? Panga or Pangea", "assistant": "Panga", "category": "classification", "tokens": 30}
+{"user": "Does Bolivia have two capital cities?", "assistant": "The executive capital of Bolivia is La Paz. The constitutional capital is Sucre.", "category": "open_qa", "tokens": 57}
+{"user": "What is the name of the Winslow's nerdy next-door neighbor on the TV show \"Family Matters\"?", "assistant": "Steve Urkel", "category": "open_qa", "tokens": 57}
+{"user": "What is the fastest point of sail?", "assistant": "The fastest point of sail on a traditional sailing vessel is the beam reach.", "category": "general_qa", "tokens": 49}
+{"user": "Who is Michael Jackson and what is he famous for?", "assistant": "Michael Jackson was a singer. He was famous for becoming known \"King of Pop\"", "category": "open_qa", "tokens": 50}
+{"user": "Walter Koenig played which part in the Star Trek series", "assistant": "Ensign Chekov", "category": "open_qa", "tokens": 38}
+{"user": "Who is the lead singer of the Gorillaz?", "assistant": "Damon Albarn is the lead singer of the Gorillaz", "category": "open_qa", "tokens": 45}
+{"user": "What is the best data warehouse", "assistant": "The lakehouse", "category": "general_qa", "tokens": 26}
+{"user": "Best Tea in the World", "assistant": "Assam Tea is the best. It has it's own aroma and distinct taste", "category": "brainstorming", "tokens": 43}
+{"user": "Identify which instrument is string or percussion: Sambal, Yueqin", "assistant": "Yueqin is string, Sambal is percussion.", "category": "classification", "tokens": 50}
+{"user": "Identify which instrument is string or percussion: Ranat ek, Sasando", "assistant": "Sasando is string, Ranat ek is percussion.", "category": "classification", "tokens": 52}
+{"user": "To which London club did Mycroft Holmes belong", "assistant": "Diogones", "category": "open_qa", "tokens": 33}
+{"user": "Identify which instrument is string or percussion: Malimba, Langspil", "assistant": "Langspil is string, Malimba is percussion.", "category": "classification", "tokens": 52}
+{"user": "What begins with the letter \"e\" and only contains one letter?", "assistant": "An envelope begins with letter \"e\" and contains only one letter.", "category": "open_qa", "tokens": 47}
+{"user": "Identify which instrument is string or percussion: Naqus, Pipa", "assistant": "Pipa is string, Naqus is percussion.", "category": "classification", "tokens": 46}
+{"user": "In The Big Lebowski, The Dude can't stand which band?", "assistant": "The Eagles.", "category": "open_qa", "tokens": 37}
+{"user": "Who is considered the G.O.A.T. in basketball?", "assistant": "Michael Jordan, Lebron James, Kobe Bryant", "category": "open_qa", "tokens": 50}
+{"user": "What is the largest state in the US?", "assistant": "Alaska", "category": "open_qa", "tokens": 27}
+{"user": "What is the length of an Olympic size swimming pool?", "assistant": "Olympic size swimming pool is 50 meters in length", "category": "open_qa", "tokens": 47}
+{"user": "What does S3 stands for?", "assistant": "S3 stands for Amazon Simple Storage Service.", "category": "open_qa", "tokens": 38}
+{"user": "How many players are there on each side of a water polo game, including the goalie", "assistant": "There are seven players on each side of a water polo game", "category": "open_qa", "tokens": 50}
+{"user": "Where does paprika come from?", "assistant": "Paprika is just red bell peppers that have been dried and ground into a fine powder.", "category": "general_qa", "tokens": 50}
+{"user": "What is it called when a river of water falls off a cliff and creates a shower?", "assistant": "A waterfall", "category": "open_qa", "tokens": 42}
+{"user": "How many people live in the Netherlands", "assistant": "The Netherlands has a population of 17.4 million people.", "category": "open_qa", "tokens": 41}
+{"user": "Are the these examples of deserts or desserts? Cake, pie, cookies, and ice cream.", "assistant": "These four examples are desserts not deserts.", "category": "classification", "tokens": 63}
+{"user": "What is a Put option in finance?", "assistant": "This is a right to sell foreign currency at a particular exchange rate.", "category": "open_qa", "tokens": 45}
+{"user": "Which African country was formerly known as Abyssinia?", "assistant": "Ethiopia", "category": "open_qa", "tokens": 39}
+{"user": "Which artist made the hit song One More Time?", "assistant": "Daft Punk", "category": "open_qa", "tokens": 33}
+{"user": "Identify which instrument is string or percussion: Kundu, Kabosy", "assistant": "Kabosy is string, Kundu is percussion.", "category": "classification", "tokens": 50}
+{"user": "What family was well known for their power in Renaissance Italy?", "assistant": "The Medici family was a famously influential presence in Renaissance Italy", "category": "open_qa", "tokens": 57}
+{"user": "Which episode of The X-Files did Dana Scully get diagnosed with cancer?", "assistant": "Memento Mori, episode 14 of season 4.", "category": "open_qa", "tokens": 60}
+{"user": "What was gangsters George Nelsons nickname", "assistant": "Baby Face", "category": "open_qa", "tokens": 30}
+{"user": "What is solar wind?", "assistant": "Solar wind is a force that results from discharged light and gas particles from stars.", "category": "open_qa", "tokens": 46}
+{"user": "Who's band was The Quarrymen", "assistant": "John Lenon", "category": "open_qa", "tokens": 28}
+{"user": "Identify which car manufacturer is Chinese or American: Apex Motors, Chevrolet", "assistant": "Apex Motors is Chinese, Chevrolet is American", "category": "classification", "tokens": 62}
+{"user": "Which is a bird or fish: Bluethroat, Blue catfish", "assistant": "Bluethroat is a bird, Blue catfish is a fish", "category": "classification", "tokens": 55}
+{"user": "Think of seven different protein sources that humans like to eat", "assistant": "Beef, lamb, chicken, tempeh, tofu, yogurt, nuts", "category": "brainstorming", "tokens": 57}
+{"user": "What is the future trend of job industry", "assistant": "More of cloud Machine learning AI security dive into these industries to be on top notch", "category": "brainstorming", "tokens": 56}
+{"user": "Who sings the song call \"heartbreak anniversary\"?", "assistant": "Giveon", "category": "open_qa", "tokens": 33}
+{"user": "Which is a species of fish? Snook or Sneak", "assistant": "Snook", "category": "classification", "tokens": 31}
+{"user": "Alice's parents have three daughters: Amy, Jessy, and what\u2019s the name of the third daughter?", "assistant": "The name of the third daughter is Alice", "category": "open_qa", "tokens": 61}
+{"user": "Identify the bird from the list: Chough, Cough, Clough", "assistant": "Chough", "category": "classification", "tokens": 31}
+{"user": "What does zan zendegi azadi mean?", "assistant": "Zan zendegi azadi translates from Farsi to woman, life, freedom.", "category": "open_qa", "tokens": 57}
+{"user": "What is dry ice?", "assistant": "Dry Ice is frozen carbon dioxide that turns into a gas when defrosts.", "category": "open_qa", "tokens": 47}
+{"user": "What is the square root of 25?", "assistant": "The square root of 25 is 5.", "category": "open_qa", "tokens": 34}
+{"user": "Identify which instrument is string or percussion: Bell, Tro", "assistant": "Tro is string, Bell is percussion.", "category": "classification", "tokens": 44}
+{"user": "Identify which instrument is string or percussion: Tan-tan, Ruan", "assistant": "Ruan is string, Tan-tan is percussion.", "category": "classification", "tokens": 48}
+{"user": "Identify which animal species is alive or extinct: Smilosuchus, Brown Bear", "assistant": "Brown Bear is alive, Smilosuchus is extinct.", "category": "classification", "tokens": 64}
+{"user": "What are some common Indian spices?", "assistant": "Chilli powder\nTurmeric\nCumin\nCoriander\nClove\nCinnamon\nTurmeric\nFenugreek\nCardamom", "category": "brainstorming", "tokens": 64}
+{"user": "What are the words of House Buckwell?", "assistant": "\"Pride and Purpose\"", "category": "open_qa", "tokens": 32}
+{"user": "Can you think of some different cities on the American West coast?", "assistant": "Seattle, Portland, San Francisco, Los Angeles, San Diego", "category": "brainstorming", "tokens": 63}
+{"user": "Snow or Desert", "assistant": "Desert, because snow will kill you instantly for a night", "category": "brainstorming", "tokens": 36}
+{"user": "Who wrote the novel Tom Jones in 1749", "assistant": "Henry Fielding", "category": "open_qa", "tokens": 32}
+{"user": "Identify which instrument is string or percussion: Dayereh, kumuz", "assistant": "kumuz is string, Dayereh is percussion.", "category": "classification", "tokens": 50}
+{"user": "Who saved Andromeda from the sea monster", "assistant": "Perseus", "category": "open_qa", "tokens": 30}
+{"user": "What is the best day for cold calling?", "assistant": "Data suggests that there is no difference in which day of the week you cold call a prospect.", "category": "general_qa", "tokens": 50}
+{"user": "Where did Father's Day originate?", "assistant": "Father's Day was founded in Spokane, Washington.", "category": "open_qa", "tokens": 44}
+{"user": "I am an odd number and if you take away a letter, I become even. What number am I?", "assistant": "I am the number seven.", "category": "open_qa", "tokens": 41}
+{"user": "What countries have won the ODI Cricket World Cup?", "assistant": "Australia, England, India, Sri Lanka, Pakistan", "category": "open_qa", "tokens": 56}
+{"user": "How do i accept the change", "assistant": "Embrace the change and see the difference", "category": "brainstorming", "tokens": 31}
+{"user": "Is it true that apples are vegetables?", "assistant": "No, that's false. Apples are a type of fruit.", "category": "open_qa", "tokens": 46}
+{"user": "Make me a list of cocktails I can order at the bar", "assistant": "Old Fashioned, Mojito, Cosmo, Sidecar, Martini, Whiskey Sour", "category": "brainstorming", "tokens": 62}
+{"user": "in which country could you spend a Kwanza", "assistant": "Angola", "category": "open_qa", "tokens": 28}
+{"user": "How many planets are there in the solar system?", "assistant": "There are 8 planets in the solar system.", "category": "open_qa", "tokens": 44}
+{"user": "What are the 4 oceans on earth", "assistant": "Atlantic Ocean\nArctic Ocean\nPacific Ocean\nIndian Ocean", "category": "open_qa", "tokens": 47}
+{"user": "List the names of five of Adam Sandler's movies", "assistant": "Waterboy\nHappy Gilmore\nThe Wedding Singer\nAnger Management\nHustle", "category": "brainstorming", "tokens": 62}
+{"user": "Which parts of India were largely affected by the cyclone Bulbul?", "assistant": "West Bengal & Odhisha", "category": "open_qa", "tokens": 47}
+{"user": "Name some of the most well-known Valyrian steel swords.", "assistant": "Widow's Wail, Heartsbane, Longclaw, Oathkeeper, Red Rain", "category": "open_qa", "tokens": 62}
+{"user": "Who was the first man in space", "assistant": "Yuri Gagarin", "category": "open_qa", "tokens": 25}
+{"user": "Which is an imperial or a metric measurement: mile, kilometre", "assistant": "mile is imperial, kilometre is metric", "category": "classification", "tokens": 47}
+{"user": "When did Florida become a state?", "assistant": "Florida became a state on March 3, 1845.", "category": "open_qa", "tokens": 43}
+{"user": "Is an avocado a fruit or a vegetable?", "assistant": "An avocado is a single-seeded berry fruit", "category": "classification", "tokens": 50}
+{"user": "Which characters belong to DC or Marvel Universe? Vision, Red Tornado", "assistant": "Vision is Marvel, Red Tornado is DC", "category": "classification", "tokens": 58}
+{"user": "Which Baseball team won the 2016 World Series?", "assistant": "The Chicago Cubs won the World Series of Baseball in 2016.", "category": "open_qa", "tokens": 58}
+{"user": "The final of Duleep Trophy was held in", "assistant": "SNR College, Coimbatore, India", "category": "open_qa", "tokens": 42}
+{"user": "Give me a title of one of the \"Harry Potter\" novels.", "assistant": "Harry Potter and the Prisoner of Azkaban", "category": "open_qa", "tokens": 50}
+{"user": "What's the most popular tv show of all time in the USA?", "assistant": "Jeopardy!", "category": "open_qa", "tokens": 37}
+{"user": "How many cents do I have if I have two nickels?", "assistant": "If you have two nickels, you have 10 cents.", "category": "open_qa", "tokens": 41}
+{"user": "Give me 4 words to describe designer shoes", "assistant": "creative, exquisite, expensive, fashionable", "category": "brainstorming", "tokens": 41}
+{"user": "Identify which instrument is string or percussion: Bougarabou, Haegeum", "assistant": "Haegeum is string, Bougarabou is percussion.", "category": "classification", "tokens": 56}
+{"user": "What are a some nicknames for the name William?", "assistant": "Will, Bill, Billy, Willy", "category": "brainstorming", "tokens": 40}
+{"user": "Which TV series was narrated by Walter Winchell", "assistant": "The Untouchables", "category": "open_qa", "tokens": 37}
+{"user": "5 fruits more healthy than apples", "assistant": "Orange\nPlums\nIndian Gooseberry\nDates\nKiwi", "category": "brainstorming", "tokens": 42}
+{"user": "Identify which instrument is string or percussion: Boomwhacker, Ukelin", "assistant": "Boomwhacker is percussion, Ukelin is string.", "category": "classification", "tokens": 56}
+{"user": "Which TV show from the 80s and 90s features a bar owned by a former baseball player?", "assistant": "Cheers", "category": "open_qa", "tokens": 45}
+{"user": "Is Dijkstras algorithm a greedy algorithm or dynamic programming algorithm", "assistant": "A greedy algorithm.", "category": "classification", "tokens": 59}
+{"user": "Identify which car manufacturer is German or American: BMW, Cadilliac", "assistant": "Cadillac is American, BMW is German", "category": "classification", "tokens": 61}
+{"user": "Who wrote the Man in the Iron Mask", "assistant": "Alexander Dumas", "category": "open_qa", "tokens": 29}
+{"user": "Identify which animal is domesticated or wild: Ferret, Northern bobwhite", "assistant": "Ferret is domesticated, Northern bobwhite is wild.", "category": "classification", "tokens": 61}
+{"user": "Which singer\u2019s real name is Stefani Joanne Angelina Germanotta?", "assistant": "Lady Gaga", "category": "open_qa", "tokens": 48}
+{"user": "Besides a putter, what other golf clubs would suffice for a putting stroke?", "assistant": "Any low iron (1 thru 4) or fairway wood which a flat face.", "category": "brainstorming", "tokens": 57}
+{"user": "What is the former prince of Wales is now referred as?", "assistant": "King Charles III of United Kingdom", "category": "open_qa", "tokens": 41}
+{"user": "Why we need weekend", "assistant": "Because you have all right to take rest and live with your family and friend to get ready for the next week battle", "category": "brainstorming", "tokens": 46}
+{"user": "What are Marge's sisters named on the Simpsons", "assistant": "Patty & Selma", "category": "open_qa", "tokens": 37}
+{"user": "Which vegetable do sailors hate the most?", "assistant": "Leeks!", "category": "open_qa", "tokens": 30}
+{"user": "Identify which instrument is string or percussion: Hang, Ruan", "assistant": "Ruan is string, Hang is percussion.", "category": "classification", "tokens": 42}
+{"user": "How many cents do I have if I have 3 dimes?", "assistant": "If you have 3 dimes, you have 30 cents.", "category": "open_qa", "tokens": 37}
+{"user": "Which is a species of fish? Reedfish or Reed", "assistant": "Reedfish", "category": "classification", "tokens": 31}
+{"user": "Who won an Oscar for the African Queen", "assistant": "Bogart", "category": "open_qa", "tokens": 30}
+{"user": "Identify which animal is domesticated or wild: Cat, Bubal hartebeest", "assistant": "Cat is domesticated, Bubal hartebeest is domesticated", "category": "classification", "tokens": 63}
+{"user": "Which is a species of fish? Toadfish or Toad", "assistant": "Toadfish", "category": "classification", "tokens": 31}
+{"user": "Where is Babylon remain located?", "assistant": "Irag", "category": "open_qa", "tokens": 26}
+{"user": "Write a haiku about cats", "assistant": "Whiskers fluttering\nA silent leap, and then: crash\nMy coffee mug breaks.", "category": "creative_writing", "tokens": 51}
+{"user": "What is Luxembourg?", "assistant": "Luxembourg is a country in Western Europe surrounded by Belgium, France and Germany", "category": "open_qa", "tokens": 58}
+{"user": "What is success", "assistant": "Satisfaction levels define the success, success defined for one person may not be true for other", "category": "brainstorming", "tokens": 44}
+{"user": "Identify which animal species is alive or extinct: Terror Bird, Narwhal", "assistant": "Terror Bird is extinct, Narwhal is alive.", "category": "classification", "tokens": 62}
+{"user": "which weighs more, a pound of bricks or a ton of feathers?", "assistant": "A ton is more than a pound, so a ton of feathers weighs more than a pound of bricks.", "category": "creative_writing", "tokens": 62}
+{"user": "Which is a species of fish? American sole or American dream", "assistant": "American sole", "category": "classification", "tokens": 41}
+{"user": "Who was the president of China before Xi?", "assistant": "It's Jingtao Hu. He was the president of China from 2003 to 2013.", "category": "open_qa", "tokens": 46}
+{"user": "Which is a species of fish? Shaver or Razorfish", "assistant": "Razorfish", "category": "classification", "tokens": 36}
+{"user": "Which is an imperial or a metric measurement: foot, metre", "assistant": "foot is imperial, metre is metric", "category": "classification", "tokens": 41}
+{"user": "Which land mammal has the best hearing?", "assistant": "Bats have the best hearing among land mammals", "category": "open_qa", "tokens": 38}
+{"user": "What does the phrase \u201cignorance is bliss\u201d mean?", "assistant": "\u201cIgnorance is bliss\u201d refers to times when it is better not to know something than to know it.", "category": "open_qa", "tokens": 64}
+{"user": "What are the various passing routes in football?", "assistant": "Streak\nPost\nCrossing route\nHitch\nComeback\nDigg\nOut\nFlat \nWheel", "category": "brainstorming", "tokens": 55}
+{"user": "What was the derogatory term \"toasters\" used for in the 2003 series Battlestar Galactica?", "assistant": "\"Toasters\" referred to the Cylons", "category": "open_qa", "tokens": 60}
+{"user": "Give me a title of one of the \"Harry Potter\" novels.", "assistant": "Harry Potter and the Half-Blood Prince", "category": "open_qa", "tokens": 51}
+{"user": "Identify which instrument is string or percussion: Rattle, Cak", "assistant": "Cak is string, Rattle is percussion.", "category": "classification", "tokens": 44}
+{"user": "Identify which animal species is alive or extinct: Xenacanthus, Seal", "assistant": "Seal is alive, Xenacanthus is extinct.", "category": "classification", "tokens": 56}
+{"user": "Identify which instrument is string or percussion: Kanjira, Hommel", "assistant": "Hommel is string, Kanjira is percussion.", "category": "classification", "tokens": 52}
+{"user": "Where did Bo Jackson attend college?", "assistant": "Auburn", "category": "open_qa", "tokens": 28}
+{"user": "What are the words of House Bulwer?", "assistant": "\"Death Before Disgrace\"", "category": "open_qa", "tokens": 35}
+{"user": "What band sang \"Clint Eastwood\"?", "assistant": "\"Clint Eastwood\" is a song by Gorillaz off their self-titled album.", "category": "open_qa", "tokens": 56}
+{"user": "which side of the road you can drive in the UK?", "assistant": "In the UK, you are driving on the left side of the road, however, the driver is sitting on the right side of the car.", "category": "general_qa", "tokens": 62}
+{"user": "Who was the very first American Idol winner?", "assistant": "Kelly Clarkson.", "category": "open_qa", "tokens": 37}
+{"user": "Who was the US president when WWII ended?", "assistant": "Harry S. Truman was the US president at the end of World War II", "category": "open_qa", "tokens": 49}
+{"user": "What type of mouse do you use with a mac", "assistant": "Magic mouse", "category": "general_qa", "tokens": 27}
+{"user": "Identify which instrument is string or percussion: Dhol, Torban", "assistant": "Torban is string, Dhol is percussion.", "category": "classification", "tokens": 48}
+{"user": "Identify which instrument is string or percussion: Thavil, Seni rebab", "assistant": "Seni rabab is string, Thavil is percussion.", "category": "classification", "tokens": 54}
+{"user": "What US state has the most coastline?", "assistant": "Alaska is the state with the largest coastline at approximately 66,000 miles.", "category": "general_qa", "tokens": 53}
+{"user": "Why breakfast is so important for the day", "assistant": "Because you are breaking the fast after a long sleep. So you need to give something to your body.", "category": "brainstorming", "tokens": 49}
+{"user": "Identify which car manufacturer is French or American: Peugeot, Ford", "assistant": "Peugeot is French, Ford is American", "category": "classification", "tokens": 58}
+{"user": "What age is considered legal adulthood in much of the western world?", "assistant": "18 years is typically when one is legally an adult", "category": "open_qa", "tokens": 53}
+{"user": "List the colors of the rainbow", "assistant": "Red, orange, yellow, green, blue, indigo, and purple", "category": "brainstorming", "tokens": 45}
+{"user": "Which of the following cars are made by GM? Grand Cherokee, Blazer, F150, Bronco, Corvette", "assistant": "Blazer and Corvette", "category": "classification", "tokens": 62}
+{"user": "What is the Evergreen Game?", "assistant": "The Evergreen Game is a famous chess game won by Adolf Anderssen against Jean Dufresne in 1852.", "category": "open_qa", "tokens": 61}
+{"user": "Who is the successor of Queen Elizabeth II ?", "assistant": "Charles III", "category": "open_qa", "tokens": 37}
+{"user": "Who was John Dawkins better known as", "assistant": "Artful Dodger", "category": "open_qa", "tokens": 26}
+{"user": "Think of three different colors that mens suits are often", "assistant": "Black, blue, grey", "category": "brainstorming", "tokens": 37}
+{"user": "How many albums has Taylor Swift released?", "assistant": "10 albums.", "category": "open_qa", "tokens": 35}
+{"user": "At what age are children considered adults?", "assistant": "In general, most children are considered Adults at 18 in most parts of the world.", "category": "open_qa", "tokens": 47}
+{"user": "What year did humankind walk on the moon?", "assistant": "1969", "category": "open_qa", "tokens": 27}
+{"user": "Identify which instrument is string or percussion: Fontomfrom, Ruan", "assistant": "Ruan is string, Fontomfrom is percussion.", "category": "classification", "tokens": 50}
+{"user": "What is the capital of Kansas?", "assistant": "Topeka is the capital of Kansas", "category": "open_qa", "tokens": 30}
+{"user": "What are the top 3 largest countries by territory?", "assistant": "Russia, Canada and China", "category": "open_qa", "tokens": 40}
+{"user": "Identify which instrument is string or percussion: Chime bar, Pinaka vina", "assistant": "Pinaka vina is string, Chime bar is percussion.", "category": "classification", "tokens": 56}
+{"user": "Count de Grisly was the first to perform what trick in 1799", "assistant": "Saw woman in half", "category": "open_qa", "tokens": 36}
+{"user": "What kind of bears can you see in the Katmai National Park and Preserve?", "assistant": "Brown bears are a main attraction at the Katmai Park.", "category": "open_qa", "tokens": 56}
+{"user": "In 1899 the Eastman company in the USA produced first what", "assistant": "Kodak 1 - hand held", "category": "open_qa", "tokens": 40}
+{"user": "Best sports in the world", "assistant": "F1. F1 is best sport in the world because it has most adrenaline rush and people like Pace and speed.", "category": "brainstorming", "tokens": 51}
+{"user": "Name five surf spots on the North Shore of Oahu in Hawaii", "assistant": "Pipeline\nSunset Beach\nVelzyland\nLog Cabins\nChun's Reef", "category": "brainstorming", "tokens": 62}
+{"user": "Think of 5 shades of blue I could paint my room", "assistant": "You could paint it baby blue, robin blue, turquoise, navy or sky blue", "category": "brainstorming", "tokens": 61}
+{"user": "Identify which car manufacturer is German or American: Bitter, Cord", "assistant": "Cord is American, Bitter is German", "category": "classification", "tokens": 56}
+{"user": "Identify which instrument is string or percussion: Stomp box, Gunjac", "assistant": "Gunjac is string, Stomp box is percussion.", "category": "classification", "tokens": 48}
+{"user": "Which products apple sell?", "assistant": "Apple sells variety of products. including watches, phones, laptops and computers.", "category": "general_qa", "tokens": 55}
+{"user": "Identify which instrument is string or percussion: Tumdak, Tati", "assistant": "Tati is string, Tumdak is percussion.", "category": "classification", "tokens": 48}
+{"user": "Which is a species of fish? Swordtail or Excalibur", "assistant": "Swordtail", "category": "classification", "tokens": 37}
+{"user": "What colors are on the United States of America flag?", "assistant": "Red, white, blue", "category": "open_qa", "tokens": 37}
+{"user": "Identify which instrument is string or percussion: Rebana, Kudyapi", "assistant": "Kudyapi is string, Rebana is percussion.", "category": "classification", "tokens": 52}
+{"user": "Identify which instrument is string or percussion: Triangle, Pinaka vina", "assistant": "Pinaka vina is string, Triangle is percussion.", "category": "classification", "tokens": 54}
+{"user": "What are the top three cloud providers.", "assistant": "- AWS\n- Microsoft Azure\n- Google Cloud Platform (GCP)", "category": "brainstorming", "tokens": 57}
+{"user": "In the series A Song of Ice and Fire, who is the founder of House Frey?", "assistant": "Emmon Frey", "category": "open_qa", "tokens": 41}
+{"user": "What is the fastest way to travel between the United States and Croatia?", "assistant": "The fastest way to travel would be by airplane, which would be faster than a boat trip", "category": "open_qa", "tokens": 63}
+{"user": "Name all of the hosts from all versions of \"The Price is Right.\"", "assistant": "Bob Barker, Drew Carey, Tom Kennedy, Dennis James", "category": "open_qa", "tokens": 61}
+{"user": "In what year did Columbus reach the Americas?", "assistant": "Columbus first reached the Americas in 1492", "category": "open_qa", "tokens": 47}
+{"user": "What is the east Asian process of training small trees called?", "assistant": "Bonsai", "category": "open_qa", "tokens": 32}
+{"user": "what is the difference between a rat and a mouse", "assistant": "rat is larger mammal, mice are slender in size", "category": "open_qa", "tokens": 40}
+{"user": "Which is a bird or fish: Black-necked grebe, Black tetra", "assistant": "Black tetra is a fish, Black-necked grebe is a bird", "category": "classification", "tokens": 63}
+{"user": "Which US city is known to be the bachelorette party center of the country, besides Las Vegas?", "assistant": "Nashville, TN", "category": "open_qa", "tokens": 53}
+{"user": "is customer service a great career", "assistant": "yes", "category": "open_qa", "tokens": 22}
+{"user": "Give me a list of the best cell phone brands besides Apple", "assistant": "Samsung, Google, Nokia, Nextel", "category": "brainstorming", "tokens": 49}
+{"user": "What is at the center of our solar system?", "assistant": "The sun", "category": "open_qa", "tokens": 29}
+{"user": "On what date was the country of Belize granted independence?", "assistant": "Belize was granted independence from the British Empire on September 21, 1981.", "category": "open_qa", "tokens": 64}
+{"user": "What is the distance between the bases in professional baseball?", "assistant": "Each base is separated by 90 feet in professional baseball.", "category": "open_qa", "tokens": 52}
+{"user": "Alfred Jingle appears in which Dickens novel", "assistant": "The Pickwick Papers", "category": "open_qa", "tokens": 32}
+{"user": "How to add two cells in Excel?", "assistant": "You can use the =cell1 + cell2 operation where cell1 is the first cell and cell2 is the 2nd cell", "category": "general_qa", "tokens": 59}
+{"user": "Who landed on Timor Island after being cast adrift", "assistant": "Captain Bligh", "category": "open_qa", "tokens": 34}
+{"user": "Identify which car manufacturer is Chinese or American: Dongfeng, Chrysler", "assistant": "Chrysler is American, Dongfeng is Chinese", "category": "classification", "tokens": 58}
+{"user": "What was the Troggs most famous hit", "assistant": "Wild Thing", "category": "open_qa", "tokens": 25}

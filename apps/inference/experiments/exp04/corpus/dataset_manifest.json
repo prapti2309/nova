@@ -1,0 +1,39 @@
+{
+  "dataset_id": "nova-exp04-pg11-alice-pd",
+  "source": "Project Gutenberg #11 (Alice in Wonderland, Lewis Carroll)",
+  "source_url": "https://www.gutenberg.org/cache/epub/11/pg11.txt",
+  "licence": "Public Domain (Project Gutenberg)",
+  "contains_user_data": false,
+  "raw_bytes": 174311,
+  "raw_sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+  "unique_paragraphs": 800,
+  "duplicates_removed": 17,
+  "tokenizer_sha256": "64863f136acc0d9615e171680b3796c1f0570128e04214eb9911321c6b95104d",
+  "splits": {
+    "train": {
+      "paragraphs": 680,
+      "bytes": 133450,
+      "sha256": "ef56bacdcaebd8d73286a3971dc9cc89fdbd5b7b636a19bee7155b60d3dc92fd",
+      "tokens": 71482,
+      "unk_tokens": 3820,
+      "unk_rate": 0.05344
+    },
+    "val": {
+      "paragraphs": 60,
+      "bytes": 8383,
+      "sha256": "411f6c584e7f08eb888096fac2cc5c6badad4c30549d8d3a9613b5698cbecd56",
+      "tokens": 4371,
+      "unk_tokens": 265,
+      "unk_rate": 0.060627
+    },
+    "test": {
+      "paragraphs": 60,
+      "bytes": 9947,
+      "sha256": "6c2ef7260bcb271a1e388b90a00eabaaabd19f59b2bc88caed9d5316702ec209",
+      "tokens": 5282,
+      "unk_tokens": 319,
+      "unk_rate": 0.060394
+    }
+  },
+  "total_tokens": 81135
+}
